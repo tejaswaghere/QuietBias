@@ -15,7 +15,7 @@ import numpy as np
 from scipy.special import expit
 
 from benchmarks.punctuation import classifier, normalize
-from shortcut.measurement import Prediction, interaction, metrics
+from quietbias.measurement import Prediction, interaction, metrics
 
 DIGEST = "bd6182891adb3cfc8334b82c062176dfbebc563bf0ba07e31c2645f916865a0a"
 

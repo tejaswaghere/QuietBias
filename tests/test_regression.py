@@ -3,7 +3,7 @@ import json
 import numpy as np
 import pytest
 
-from shortcut.regression import Policy, Suite, export
+from quietbias.regression import Policy, Suite, export
 
 
 def test_thresholds():
@@ -42,7 +42,7 @@ def test_generated(tmp_path, monkeypatch):
     assert "private" not in out.read_text()
     with pytest.raises(FileExistsError):
         export(path, out, Policy(1, 0, 0))
-    monkeypatch.setenv("SHORTCUT_REVIEW", str(path))
+    monkeypatch.setenv("QUIETBIAS_REVIEW", str(path))
     import runpy
 
     check = runpy.run_path(str(out))["test_reviewed_pairs"]

@@ -1,8 +1,8 @@
 import numpy as np
 import pytest
 
-from shortcut.discovery import features, screen
-from shortcut.envelope import swap, wrap
+from quietbias.discovery import features, screen
+from quietbias.envelope import swap, wrap
 
 
 def test_fisher():

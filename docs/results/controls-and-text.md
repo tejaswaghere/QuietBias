@@ -4,7 +4,7 @@ Run the commands in the [README](../../README.md) with the locked environment. E
 
 ## When single and joint edits disagree
 
-[Controls](controls-v1.json) · [Experiment](../../benchmarks/controls.py) · [Generator](../../src/shortcut/controls.py)
+[Controls](controls-v1.json) · [Experiment](../../benchmarks/controls.py) · [Generator](../../src/quietbias/controls.py)
 
 Ten independent seeds 0–9 with streams spawned from [100, seed]. Each has 2,000 training and 500 independent evaluation rows. Four models per case include a fixed score, logistic regression, a 32-tree forest and 30-stage boosting. All target edits reverse signs on A, B or both. Subtract flips on the same rows for a corresponding nuisance sign edit and divide by 500. Nuisance columns match presence and edit count, without matching label association. Per-seed JSON also reports raw flips among affected rows, unconditional probability changes and mean absolute four-way contrasts. Empty affected sets have null rates.
 

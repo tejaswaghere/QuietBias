@@ -3,8 +3,8 @@ import pytest
 from sklearn.tree import DecisionTreeClassifier
 
 from benchmarks.synthetic import evaluate, run
-from shortcut.measurement import Adapter, Prediction, metrics
-from shortcut.synthetic import Config, edit, generate
+from quietbias.measurement import Adapter, Prediction, metrics
+from quietbias.synthetic import Config, edit, generate
 
 
 def test_generation():

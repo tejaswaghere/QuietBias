@@ -1,17 +1,16 @@
-# Shortcut
+# QuietBias
 
 *Your model is accurate. Is it accurate for the right reasons?*
 
-Shortcut investigates when a classifier depends on features that may fail under distribution shift. This local binary-classification prototype supports synthetic controls, text screening, synthetic header edits, budgeted pair search and a report-based invariance check. See [reviewed text and trained-model results](docs/results/review-and-transfer.md) and [earlier experiments](docs/results/controls-and-text.md). Local pytest export supports reviewed text pairs and binary probability predictors. The public package name remains undecided.
+QuietBias investigates when a classifier depends on features that may fail under distribution shift. This local binary-classification prototype supports synthetic controls, text screening, synthetic header edits, budgeted pair search and a report-based invariance check. See [reviewed text and trained-model results](docs/results/review-and-transfer.md) and [earlier experiments](docs/results/controls-and-text.md). Local pytest export supports reviewed text pairs and binary probability predictors. The Python package is `quietbias`. Install it from this checkout.
 
-[First experiment](docs/results/initial.md) Â· [Recorded JSON](docs/results/initial.json) Â· [Research review](docs/research/related_work.md) Â· [Roadmap](ROADMAP.md)
+[First experiment](docs/results/initial.md) · [Recorded JSON](docs/results/initial.json) · [Research review](docs/research/related_work.md) · [Roadmap](ROADMAP.md)
 
 ## Run in VS Code
 
-Open D:\Shortcut as the folder and use a PowerShell terminal. The existing environment needs no activation. From a fresh checkout install Python 3.12 and uv first. On this machine the following restores the locked environment without changing script execution policy.
+Open the repository root in VS Code and use a PowerShell terminal. The existing environment needs no activation. From a fresh checkout install Python 3.12 and uv first. On this machine the following restores the locked environment without changing script execution policy.
 
 ~~~powershell
-Set-Location D:\Shortcut
 $env:UV_CACHE_DIR = "$PWD\.cache\uv"
 $env:UV_PYTHON_DOWNLOADS = "never"
 uv sync --locked --python "$env:LOCALAPPDATA\Python\pythoncore-3.12-64\python.exe"
@@ -49,7 +48,7 @@ if (!(Test-Path data/sms.zip)) {
     Invoke-WebRequest -UseBasicParsing -Uri 'https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip' -OutFile data/sms.zip
 }
 .\.venv\Scripts\python.exe -m benchmarks.sms
-.\.venv\Scripts\python.exe -m shortcut.check artifacts/sms.json --mode body_only --minimum 1000 --max-flip 0 --max-dp 0
+.\.venv\Scripts\python.exe -m quietbias.check artifacts/sms.json --mode body_only --minimum 1000 --max-flip 0 --max-dp 0
 .\.venv\Scripts\python.exe -m benchmarks.review
 ~~~
 
@@ -63,9 +62,9 @@ The transfer studies generate their own data. The punctuation study and live rep
 .\.venv\Scripts\python.exe -m benchmarks.transfer
 .\.venv\Scripts\python.exe -m benchmarks.transfer artifacts/replication.json 200
 .\.venv\Scripts\python.exe -m benchmarks.punctuation
-$env:SHORTCUT_REVIEW = "artifacts/punctuation-review.json"
+$env:QUIETBIAS_REVIEW = "artifacts/punctuation-review.json"
 if (!(Test-Path artifacts/test_reviewed.py)) {
-    .\.venv\Scripts\python.exe -m shortcut.regression $env:SHORTCUT_REVIEW artifacts/test_reviewed.py --minimum 18 --max-flip 0 --max-dp 1 --max-regression 0
+    .\.venv\Scripts\python.exe -m quietbias.regression $env:QUIETBIAS_REVIEW artifacts/test_reviewed.py --minimum 18 --max-flip 0 --max-dp 1 --max-regression 0
 }
 .\.venv\Scripts\python.exe -m pytest -q -p benchmarks.fixtures artifacts/test_reviewed.py
 ~~~

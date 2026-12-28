@@ -10,9 +10,9 @@ import numpy as np
 from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 
-from shortcut.controls import Scenario, interval
-from shortcut.measurement import Adapter, interaction
-from shortcut.synthetic import edit
+from quietbias.controls import Scenario, interval
+from quietbias.measurement import Adapter, interaction
+from quietbias.synthetic import edit
 
 CASES = [
     Scenario("partial", copy_probability=0.8),

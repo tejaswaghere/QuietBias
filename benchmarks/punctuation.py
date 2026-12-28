@@ -16,7 +16,7 @@ from sklearn.pipeline import Pipeline, make_pipeline
 
 from benchmarks.review import sample, validate
 from benchmarks.sms import DIGEST, corpus
-from shortcut.measurement import Prediction, metrics
+from quietbias.measurement import Prediction, metrics
 
 
 def normalize(text: str) -> str:

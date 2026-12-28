@@ -9,9 +9,9 @@ from time import perf_counter
 
 import numpy as np
 
-from shortcut.controls import interval
-from shortcut.measurement import Adapter
-from shortcut.search import search
+from quietbias.controls import interval
+from quietbias.measurement import Adapter
+from quietbias.search import search
 
 
 def trial(seed: int, kind: str) -> dict:

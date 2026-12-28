@@ -5,8 +5,8 @@ from itertools import combinations
 
 import numpy as np
 
-from shortcut.measurement import Adapter, interaction
-from shortcut.synthetic import edit
+from quietbias.measurement import Adapter, interaction
+from quietbias.synthetic import edit
 
 
 @dataclass(frozen=True)

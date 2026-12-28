@@ -2,8 +2,8 @@ import numpy as np
 import pytest
 
 from benchmarks.search import trial
-from shortcut.measurement import Adapter
-from shortcut.search import search
+from quietbias.measurement import Adapter
+from quietbias.search import search
 
 
 def test_budget():

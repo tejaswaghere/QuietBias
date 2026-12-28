@@ -14,10 +14,10 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 
-from shortcut.controls import interval
-from shortcut.discovery import features, screen
-from shortcut.envelope import FIELDS, swap, wrap
-from shortcut.measurement import Prediction, interaction, metrics
+from quietbias.controls import interval
+from quietbias.discovery import features, screen
+from quietbias.envelope import FIELDS, swap, wrap
+from quietbias.measurement import Prediction, interaction, metrics
 
 DIGEST = "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaF9963ce3".lower()
 

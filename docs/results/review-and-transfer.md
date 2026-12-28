@@ -22,7 +22,7 @@ A separate live pytest replay uses the same accepted pairs for the raw and norma
 
 ## Do the synthetic search rankings transfer?
 
-[Initial seeds 0–19](transfer-v1.json) · [Replication seeds 200–219](transfer-replication-v1.json) · [Generator](../../benchmarks/transfer.py) · [Ranking](../../src/shortcut/permutation.py)
+[Initial seeds 0–19](transfer-v1.json) · [Replication seeds 200–219](transfer-replication-v1.json) · [Generator](../../benchmarks/transfer.py) · [Ranking](../../src/quietbias/permutation.py)
 
 The earlier context switch separated the rows influenced by each planted pair. Here two noisy channels both contribute evidence on every row, with weights w and 1−w for w uniform from .15 to .85. Each channel produces two correlated measurements sharing a latent noise term, plus independent noise. Four nuisance variables complete eight candidates. A ninth content feature stays fixed. Each run trains logistic regression and a 32-tree depth-six forest on 2,000 rows. Search uses 384 independent rows. Verification uses another 768, from separate spawned streams.
 

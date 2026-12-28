@@ -1,4 +1,4 @@
-# Status | 2026-12-29
+# QuietBias status | 2026-12-29
 
 Completed the punctuation pilot, trained-model search comparison, independent replication, local pytest export and ISOT input checker. See [results](docs/results/review-and-transfer.md), [prior experiments](docs/results/controls-and-text.md), [roadmap](ROADMAP.md) and [run commands](README.md).
 
@@ -8,4 +8,4 @@ Local Python 3.12.10 and uv on D, CPU only. 57 unit/integration tests plus a sep
 
 The [YouTube pilot](docs/results/youtube.md) uses public data and independently trained classifiers. It reproduces decisions and counts. ISOT is optional. Recreating the previous MuRIL experiment would require its original split and model. Use the README preflight before inference. Confirm label mapping and exact title/body preprocessing, then obtain the original trusted checkpoint and tokenizer or equivalent local predictor. Do not treat a new split as the original. No actual ISOT results yet.
 
-Other open items include permutation stability, more diverse reviewed samples, broader data licensing, and a distinct release name. The PyPI name shortcut is already used. No public release is authorized.
+QuietBias uses the quietbias distribution and import name. Use QUIETBIAS_REVIEW for the private replay. The local checkout remains at D:\Shortcut. Other open items include permutation stability, more diverse reviewed samples and broader data licensing. No public release is authorized.

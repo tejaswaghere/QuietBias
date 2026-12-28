@@ -12,8 +12,8 @@ import sklearn
 from sklearn.linear_model import LogisticRegression
 from sklearn.tree import DecisionTreeClassifier
 
-from shortcut.measurement import Adapter, interaction, metrics
-from shortcut.synthetic import Config, edit, generate
+from quietbias.measurement import Adapter, interaction, metrics
+from quietbias.synthetic import Config, edit, generate
 
 
 def evaluate(model: Adapter, x: np.ndarray, y: np.ndarray) -> dict:

@@ -2,8 +2,8 @@ import numpy as np
 import pytest
 
 from benchmarks.transfer import METHODS, generate
-from shortcut.measurement import Adapter
-from shortcut.permutation import permute, rank_pairs
+from quietbias.measurement import Adapter
+from quietbias.permutation import permute, rank_pairs
 
 
 def test_group():

@@ -9,13 +9,13 @@ import pytest
 from benchmarks.punctuation import classifier, partitions
 from benchmarks.review import sample, validate
 from benchmarks.sms import corpus
-from shortcut.regression import Predict
+from quietbias.regression import Predict
 
 
 def fit(mode: str) -> Predict:
     texts, y = corpus(Path("data/sms.zip"))
     review = json.loads(
-        Path(os.environ["SHORTCUT_REVIEW"]).read_text(encoding="utf-8-sig")
+        Path(os.environ["QUIETBIAS_REVIEW"]).read_text(encoding="utf-8-sig")
     )
     validate(sample(texts, y), review)
     train, _ = partitions(texts, y, review)

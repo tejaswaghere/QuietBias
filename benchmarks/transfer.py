@@ -9,9 +9,9 @@ import numpy as np
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 
-from shortcut.controls import interval
-from shortcut.measurement import Adapter
-from shortcut.permutation import rank_pairs
+from quietbias.controls import interval
+from quietbias.measurement import Adapter
+from quietbias.permutation import rank_pairs
 
 METHODS = ("random", "group_loss", "sensitivity", "overlap", "diverse", "exhaustive")
 

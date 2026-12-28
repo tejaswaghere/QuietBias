@@ -2,7 +2,7 @@ import numpy as np
 import pytest
 
 from benchmarks.sms import trial
-from shortcut.check import assess
+from quietbias.check import assess
 
 
 def test_live_invariance():

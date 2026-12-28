@@ -2,8 +2,8 @@ import numpy as np
 import pytest
 
 from benchmarks.controls import CASES, evaluate
-from shortcut.controls import Scenario, interval
-from shortcut.measurement import Adapter
+from quietbias.controls import Scenario, interval
+from quietbias.measurement import Adapter
 
 
 @pytest.mark.parametrize("case", CASES)

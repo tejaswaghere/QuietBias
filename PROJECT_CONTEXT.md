@@ -1,4 +1,4 @@
-# Shortcut | project context
+# QuietBias | project context
 
 Tejas Waghere's speech classifier lost substantial accuracy moving from RAVDESS to CREMA-D. Near-perfect ISOT fake news performance also raised questions about Reuters style. Both motivate testing whether benchmark success survives changes in incidental cues. Neither observation proves a specific mechanism.
 

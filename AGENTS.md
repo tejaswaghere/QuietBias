@@ -1,4 +1,4 @@
-# Working on Shortcut
+# Working on QuietBias
 
 Read PROJECT_CONTEXT.md, STATUS.md, ROADMAP.md and the relevant decision and result notes before editing. The user authorized continued local work. The 20 punctuation edits were reviewed. Preserve the private verdicts and exclude unsure cases. Respect the user's current scope.
 

@@ -4,4 +4,4 @@
 
 The original synthetic search assumed clean disjoint mechanisms. Evaluate trained models on continuous mixtures and rank against independent verification rows with a common donor order for each split. Grouped permutation loss provides a second baseline alongside individual sensitivity. Separating ranking and verification makes sampling instability visible. See the [negative replication](../results/review-and-transfer.md).
 
-The public name remains unresolved. The [PyPI registry](https://pypi.org/pypi/shortcut/json) already contains shortcut 0.0.2 for a [desktop shortcut tool](https://github.com/martinohanlon/shortcut). Keep shortcut-local and the current import local until a distinct distribution and import name are chosen. Nothing was published.
+The original name conflicted with an existing package. The [PyPI registry](https://pypi.org/pypi/shortcut/json) already contains shortcut 0.0.2 for a [desktop shortcut tool](https://github.com/martinohanlon/shortcut). On 2026-12-29 Tejas selected QuietBias. Use quietbias for both the distribution and Python imports. Nothing was published.

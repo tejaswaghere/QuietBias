@@ -4,7 +4,7 @@ from itertools import combinations
 
 import numpy as np
 
-from shortcut.measurement import Adapter, interaction
+from quietbias.measurement import Adapter, interaction
 
 
 def permute(x: np.ndarray, columns: tuple[int, ...], order: np.ndarray) -> np.ndarray:

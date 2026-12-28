@@ -1,0 +1,7 @@
+$env:UV_CACHE_DIR = Join-Path $PSScriptRoot ".cache\uv"
+$env:UV_PYTHON_DOWNLOADS = "never"
+$env:HF_HOME = Join-Path $PSScriptRoot ".cache\huggingface"
+$env:TORCH_HOME = Join-Path $PSScriptRoot ".cache\torch"
+$env:OMP_NUM_THREADS = "1"
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:MKL_NUM_THREADS = "1"

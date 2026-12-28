@@ -1,0 +1,14 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+artifacts/
+data/
+.env
+*.pkl
+*.joblib
+*.safetensors
+*.pt
+*.onnx

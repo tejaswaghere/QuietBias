@@ -1,0 +1,896 @@
+{
+  "source": "bd6182891adb3cfc8334b82c062176dfbebc563bf0ba07e31c2645f916865a0a",
+  "folds": {
+    "Youtube01-Psy": {
+      "train": 1600,
+      "test": 350,
+      "excluded": 6,
+      "models": {
+        "word": {
+          "effects": {
+            "original": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.8971428571428571,
+              "macro_f1": 0.8966569338276302,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.8971428571428571,
+              "macro_f1": 0.8966569338276302,
+              "affected": 282,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.8971428571428571,
+              "macro_f1": 0.8966569338276302,
+              "affected": 35,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.8971428571428571,
+              "macro_f1": 0.8966569338276302,
+              "affected": 284,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 33,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1400
+        },
+        "case_sensitive": {
+          "effects": {
+            "original": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.8828571428571429,
+              "macro_f1": 0.8820473618885574,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 350,
+              "flips": 12,
+              "flip_rate": 0.03428571428571429,
+              "mean_abs_dp": 0.02049561775509154,
+              "mean_true_dp": 0.010575694491502158,
+              "accuracy": 0.9171428571428571,
+              "macro_f1": 0.9168979605203906,
+              "affected": 282,
+              "affected_flip_rate": 0.0425531914893617
+            },
+            "punctuation": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.002004505153947913,
+              "mean_true_dp": 5.896858290414673e-05,
+              "accuracy": 0.8828571428571429,
+              "macro_f1": 0.8820473618885574,
+              "affected": 35,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 350,
+              "flips": 14,
+              "flip_rate": 0.04,
+              "mean_abs_dp": 0.02190242857264273,
+              "mean_true_dp": 0.010479158857001543,
+              "accuracy": 0.9114285714285715,
+              "macro_f1": 0.9111085622526811,
+              "affected": 284,
+              "affected_flip_rate": 0.04929577464788732
+            }
+          },
+          "both_applicable": 33,
+          "joint_only_flips": 2,
+          "mean_abs_contrast": {
+            "score": 0.005965743928421313,
+            "probability": 0.0006668685357408352,
+            "label": 0.005714285714285714
+          },
+          "calls": 4,
+          "rows": 1400
+        },
+        "normalized_character": {
+          "effects": {
+            "original": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9,
+              "macro_f1": 0.8996386993175431,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9,
+              "macro_f1": 0.8996386993175431,
+              "affected": 282,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9,
+              "macro_f1": 0.8996386993175431,
+              "affected": 35,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9,
+              "macro_f1": 0.8996386993175431,
+              "affected": 284,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 33,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1400
+        }
+      }
+    },
+    "Youtube02-KatyPerry": {
+      "train": 1593,
+      "test": 350,
+      "excluded": 13,
+      "models": {
+        "word": {
+          "effects": {
+            "original": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9371428571428572,
+              "macro_f1": 0.937124379409459,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9371428571428572,
+              "macro_f1": 0.937124379409459,
+              "affected": 283,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9371428571428572,
+              "macro_f1": 0.937124379409459,
+              "affected": 34,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9371428571428572,
+              "macro_f1": 0.937124379409459,
+              "affected": 286,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 31,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1400
+        },
+        "case_sensitive": {
+          "effects": {
+            "original": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9228571428571428,
+              "macro_f1": 0.9228514748022303,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 350,
+              "flips": 2,
+              "flip_rate": 0.005714285714285714,
+              "mean_abs_dp": 0.01430406189233577,
+              "mean_true_dp": 0.0020060948101863645,
+              "accuracy": 0.9285714285714286,
+              "macro_f1": 0.9285708454762895,
+              "affected": 283,
+              "affected_flip_rate": 0.007067137809187279
+            },
+            "punctuation": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0009220389825264027,
+              "mean_true_dp": 6.66290073117941e-05,
+              "accuracy": 0.9228571428571428,
+              "macro_f1": 0.9228514748022303,
+              "affected": 34,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 350,
+              "flips": 1,
+              "flip_rate": 0.002857142857142857,
+              "mean_abs_dp": 0.014556235658685825,
+              "mean_true_dp": 0.0020744806971160364,
+              "accuracy": 0.9257142857142857,
+              "macro_f1": 0.9257118599791014,
+              "affected": 286,
+              "affected_flip_rate": 0.0034965034965034965
+            }
+          },
+          "both_applicable": 31,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.000628518850320039,
+            "probability": 9.524851947201936e-05,
+            "label": 0.002857142857142857
+          },
+          "calls": 4,
+          "rows": 1400
+        },
+        "normalized_character": {
+          "effects": {
+            "original": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9171428571428571,
+              "macro_f1": 0.9171259440702184,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9171428571428571,
+              "macro_f1": 0.9171259440702184,
+              "affected": 283,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9171428571428571,
+              "macro_f1": 0.9171259440702184,
+              "affected": 34,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 350,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9171428571428571,
+              "macro_f1": 0.9171259440702184,
+              "affected": 286,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 31,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1400
+        }
+      }
+    },
+    "Youtube03-LMFAO": {
+      "train": 1472,
+      "test": 438,
+      "excluded": 46,
+      "models": {
+        "word": {
+          "effects": {
+            "original": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9223744292237442,
+              "macro_f1": 0.9222431077694235,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9223744292237442,
+              "macro_f1": 0.9222431077694235,
+              "affected": 360,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9223744292237442,
+              "macro_f1": 0.9222431077694235,
+              "affected": 34,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9223744292237442,
+              "macro_f1": 0.9222431077694235,
+              "affected": 366,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 28,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1752
+        },
+        "case_sensitive": {
+          "effects": {
+            "original": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9223744292237442,
+              "macro_f1": 0.9223339452603472,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 438,
+              "flips": 5,
+              "flip_rate": 0.01141552511415525,
+              "mean_abs_dp": 0.02729435964259808,
+              "mean_true_dp": -0.001735046205003419,
+              "accuracy": 0.9155251141552512,
+              "macro_f1": 0.9155141044422086,
+              "affected": 360,
+              "affected_flip_rate": 0.013888888888888888
+            },
+            "punctuation": {
+              "n": 438,
+              "flips": 1,
+              "flip_rate": 0.00228310502283105,
+              "mean_abs_dp": 0.002221077403195854,
+              "mean_true_dp": 0.00010438865598957775,
+              "accuracy": 0.9246575342465754,
+              "macro_f1": 0.9246099841959494,
+              "affected": 34,
+              "affected_flip_rate": 0.029411764705882353
+            },
+            "both": {
+              "n": 438,
+              "flips": 5,
+              "flip_rate": 0.01141552511415525,
+              "mean_abs_dp": 0.02857071890492979,
+              "mean_true_dp": -0.0010024707662369043,
+              "accuracy": 0.9200913242009132,
+              "macro_f1": 0.92007090904351,
+              "affected": 366,
+              "affected_flip_rate": 0.01366120218579235
+            }
+          },
+          "both_applicable": 28,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0043509235551735794,
+            "probability": 0.0007059905630901842,
+            "label": 0.00228310502283105
+          },
+          "calls": 4,
+          "rows": 1752
+        },
+        "normalized_character": {
+          "effects": {
+            "original": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9315068493150684,
+              "macro_f1": 0.9314711281708945,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9315068493150684,
+              "macro_f1": 0.9314711281708945,
+              "affected": 360,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9315068493150684,
+              "macro_f1": 0.9314711281708945,
+              "affected": 34,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 438,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9315068493150684,
+              "macro_f1": 0.9314711281708945,
+              "affected": 366,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 28,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1752
+        }
+      }
+    },
+    "Youtube04-Eminem": {
+      "train": 1378,
+      "test": 448,
+      "excluded": 130,
+      "models": {
+        "word": {
+          "effects": {
+            "original": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9397321428571429,
+              "macro_f1": 0.9392231048672766,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9397321428571429,
+              "macro_f1": 0.9392231048672766,
+              "affected": 364,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9397321428571429,
+              "macro_f1": 0.9392231048672766,
+              "affected": 39,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9397321428571429,
+              "macro_f1": 0.9392231048672766,
+              "affected": 365,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 38,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1792
+        },
+        "case_sensitive": {
+          "effects": {
+            "original": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.96875,
+              "macro_f1": 0.9685897435897436,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 448,
+              "flips": 4,
+              "flip_rate": 0.008928571428571428,
+              "mean_abs_dp": 0.027076347501139606,
+              "mean_true_dp": 0.003473347630622296,
+              "accuracy": 0.96875,
+              "macro_f1": 0.9686092370523113,
+              "affected": 364,
+              "affected_flip_rate": 0.01098901098901099
+            },
+            "punctuation": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0008838131016945614,
+              "mean_true_dp": -4.462346710168101e-05,
+              "accuracy": 0.96875,
+              "macro_f1": 0.9685897435897436,
+              "affected": 39,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 448,
+              "flips": 4,
+              "flip_rate": 0.008928571428571428,
+              "mean_abs_dp": 0.02735808404666696,
+              "mean_true_dp": 0.0036362742117285888,
+              "accuracy": 0.96875,
+              "macro_f1": 0.9686092370523113,
+              "affected": 365,
+              "affected_flip_rate": 0.010958904109589041
+            }
+          },
+          "both_applicable": 38,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.002246428338506306,
+            "probability": 0.0003002014367004595,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1792
+        },
+        "normalized_character": {
+          "effects": {
+            "original": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9732142857142857,
+              "macro_f1": 0.9730591135967286,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9732142857142857,
+              "macro_f1": 0.9730591135967286,
+              "affected": 364,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9732142857142857,
+              "macro_f1": 0.9730591135967286,
+              "affected": 39,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 448,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9732142857142857,
+              "macro_f1": 0.9730591135967286,
+              "affected": 365,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 38,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1792
+        }
+      }
+    },
+    "Youtube05-Shakira": {
+      "train": 1435,
+      "test": 370,
+      "excluded": 151,
+      "models": {
+        "word": {
+          "effects": {
+            "original": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9135135135135135,
+              "macro_f1": 0.9117708426480671,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9135135135135135,
+              "macro_f1": 0.9117708426480671,
+              "affected": 302,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9135135135135135,
+              "macro_f1": 0.9117708426480671,
+              "affected": 45,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9135135135135135,
+              "macro_f1": 0.9117708426480671,
+              "affected": 306,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 41,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1480
+        },
+        "case_sensitive": {
+          "effects": {
+            "original": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.927027027027027,
+              "macro_f1": 0.9258302336459006,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 370,
+              "flips": 5,
+              "flip_rate": 0.013513513513513514,
+              "mean_abs_dp": 0.021519049805239318,
+              "mean_true_dp": 0.005380690949515879,
+              "accuracy": 0.9297297297297298,
+              "macro_f1": 0.928526850723647,
+              "affected": 302,
+              "affected_flip_rate": 0.016556291390728478
+            },
+            "punctuation": {
+              "n": 370,
+              "flips": 1,
+              "flip_rate": 0.002702702702702703,
+              "mean_abs_dp": 0.001172037437545791,
+              "mean_true_dp": 0.00030765515466945297,
+              "accuracy": 0.9297297297297298,
+              "macro_f1": 0.9286265432098766,
+              "affected": 45,
+              "affected_flip_rate": 0.022222222222222223
+            },
+            "both": {
+              "n": 370,
+              "flips": 5,
+              "flip_rate": 0.013513513513513514,
+              "mean_abs_dp": 0.02202359937653267,
+              "mean_true_dp": 0.005741013085240671,
+              "accuracy": 0.9297297297297298,
+              "macro_f1": 0.928526850723647,
+              "affected": 306,
+              "affected_flip_rate": 0.016339869281045753
+            }
+          },
+          "both_applicable": 41,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.002181919204300278,
+            "probability": 0.0003032706688624635,
+            "label": 0.002702702702702703
+          },
+          "calls": 4,
+          "rows": 1480
+        },
+        "normalized_character": {
+          "effects": {
+            "original": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9324324324324325,
+              "macro_f1": 0.9314179796107507,
+              "affected": 0,
+              "affected_flip_rate": null
+            },
+            "lower": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9324324324324325,
+              "macro_f1": 0.9314179796107507,
+              "affected": 302,
+              "affected_flip_rate": 0.0
+            },
+            "punctuation": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9324324324324325,
+              "macro_f1": 0.9314179796107507,
+              "affected": 45,
+              "affected_flip_rate": 0.0
+            },
+            "both": {
+              "n": 370,
+              "flips": 0,
+              "flip_rate": 0.0,
+              "mean_abs_dp": 0.0,
+              "mean_true_dp": 0.0,
+              "accuracy": 0.9324324324324325,
+              "macro_f1": 0.9314179796107507,
+              "affected": 306,
+              "affected_flip_rate": 0.0
+            }
+          },
+          "both_applicable": 41,
+          "joint_only_flips": 0,
+          "mean_abs_contrast": {
+            "score": 0.0,
+            "probability": 0.0,
+            "label": 0.0
+          },
+          "calls": 4,
+          "rows": 1480
+        }
+      }
+    }
+  },
+  "seconds": 4.4960542999997415
+}

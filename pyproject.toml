@@ -6,9 +6,16 @@ build-backend = "uv_build"
 name = "quietbias"
 description = "Discover and test classifier reliance on individual and grouped features."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Tejas Waghere" }]
 version = "0.1.0.dev0"
 requires-python = ">=3.12,<3.13"
 dependencies = ["numpy>=2.1,<3", "scikit-learn>=1.6,<2", "scipy>=1.14,<2"]
+
+[project.urls]
+Repository = "https://github.com/tejaswaghere/QuietBias"
+Issues = "https://github.com/tejaswaghere/QuietBias/issues"
 
 [dependency-groups]
 dev = ["pytest>=8,<10", "ruff>=0.11,<1"]

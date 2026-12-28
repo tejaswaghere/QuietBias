@@ -20,6 +20,16 @@ Two-sided 95% Clopper–Pearson intervals apply to marginal flip counts and join
 
 Use `report.to_json()` or `report.to_markdown()`. Calls and evaluated_rows cover only predictor work performed by QuietBias. For precomputed scores both are zero. With live predictions, the report counts callback invocations and four times the input length. Any work internal to the callback is outside this count.
 
+## Ranking numeric pairs
+
+Use `from quietbias import rank_pairs` with a deterministic function returning one class-1 probability per input row, a finite two-dimensional NumPy matrix, and distinct integer column indices. No labels are needed. See [examples/rank.py](../examples/rank.py).
+
+For each repeat, randomly permute rows and move the selected columns together using the same donor order for both single edits and the pair. Score the mean absolute probability contrast across all rows. Each PairScore includes the average contrast, the sample standard deviation across shuffles, and the number of unique wins. A winning contrast must exceed 1e-12. Ties within NumPy isclose tolerances (relative 1e-10, absolute 1e-12) count as no unique winner.
+
+The cost for k columns and r repeats is 1 + r × (k + k(k−1)/2) full-batch calls. The original batch is reused. Defaults are five repeats, seed 0 and a 200-call cap. The function checks this cost before inference. Select a small set of candidates on discovery data and verify promising groups on separate rows.
+
+Permutation preserves relationships inside the edited pair but may create implausible combinations with other columns. Shuffle variation measures uncertainty from random donors conditional on the data and model. It does not account for new samples or retraining. See [stability results](results/stability.md).
+
 ## CI policy
 
 - `--minimum N` requires at least N aligned examples. Insufficient evidence has priority over a threshold failure.

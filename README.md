@@ -70,6 +70,10 @@ print(report.cancellation_flips)  # 1
 
 For live predictions, [run the scikit-learn example](examples/live.py) with `uv run python examples/live.py`. Pass a function that returns one positive-class probability per input to `audit_model`. Keep inputs aligned across all four conditions.
 
+### Find pairs to investigate
+
+Run `uv run python examples/rank.py` to see a [known interaction](examples/rank.py) recovered from four numeric features. For your own fitted classifier, call `rank_pairs(predict, x, columns=[0, 1, 2, 3], repeats=5, max_calls=51)`. The function scores every requested pair and reports variation across shuffles. See the [cost and interpretation guide](docs/audit.md#ranking-numeric-pairs).
+
 ### Check regressions in CI
 
 ```sh
@@ -88,6 +92,7 @@ This illustrates an inclusive limit on a toy fixture. Choose thresholds on devel
 
 ## Evidence and limits
 
+- [Shuffle stability](docs/results/stability.md) shows why rankings can change while measured effects remain similar.
 - [Search on trained models](docs/results/review-and-transfer.md) found that a promising pair-ranking advantage reversed on new seeds. We include the unsuccessful replication.
 - [Unseen-video spam detection](docs/results/youtube.md) tested real text across five video groups. Two comments flipped only after both edits. Whether the edits preserved meaning remains open.
 - [Controlled metadata and XOR](docs/results/controls-and-text.md) show why association, model sensitivity and undesirable behavior need different evidence.

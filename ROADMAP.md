@@ -10,7 +10,7 @@
 | 4 · Search | Trained-model replication complete, external evaluation pending | Compare random, exhaustive and adaptive recovery at equal budgets. Measure precision, recall, false discoveries, time and peak memory. |
 | 5 · Real evaluation | SMS and YouTube pilots complete, ISOT optional | Verify licenses, start with 20 Newsgroups, then ISOT and reviews. Compare traditional and transformer models on held-out shifts and groups. |
 | 6 · Verification and mitigation | Paired replication and two preprocessing pilots | Paired uncertainty, independent replication, ablations and before/after transfer results including failures. |
-| 7 · Developer tools | SMS checker, live pytest export and baseline comparison | Reviewed findings produce repeatable pytest checks, version comparisons, reports and documented CLI exit codes. |
+| 7 · Developer tools | Paired API, CSV CLI, reports, pytest export and baseline comparison | Reviewed findings produce repeatable pytest checks, version comparisons, reports and documented CLI exit codes. |
 | 8 · Release preparation | QuietBias selected, release pending | Audited licenses, GitHub and PyPI name checks, reproducible demo, complete documentation and explicit release approval. |
 
 Consider multimodal work only after text evaluation matures.

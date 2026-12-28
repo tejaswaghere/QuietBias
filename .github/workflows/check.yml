@@ -4,7 +4,11 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -14,3 +18,7 @@ jobs:
       - run: uv run --locked ruff check .
       - run: uv run --locked ruff format --check .
       - run: uv run --locked python -m pytest -q
+      - run: uv run --locked quietbias demo
+      - run: uv run --locked quietbias audit examples/paired.csv --minimum 4 --max-joint-only 0.25
+      - run: uv run --locked python examples/live.py
+      - run: uv build --wheel

@@ -12,3 +12,5 @@ data/
 *.safetensors
 *.pt
 *.onnx
+dist/
+/report.json

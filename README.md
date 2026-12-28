@@ -1,94 +1,97 @@
 # QuietBias
 
-*Your model is accurate. Is it accurate for the right reasons?*
+[![Checks](https://github.com/tejaswaghere/QuietBias/actions/workflows/check.yml/badge.svg)](https://github.com/tejaswaghere/QuietBias/actions/workflows/check.yml)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776ab)](pyproject.toml)
+[![License MIT](https://img.shields.io/badge/license-MIT-26876a)](LICENSE)
 
-QuietBias investigates when a classifier depends on features that may fail under distribution shift. This local binary-classification prototype supports synthetic controls, text screening, synthetic header edits, budgeted pair search and a report-based invariance check. See [reviewed text and trained-model results](docs/results/review-and-transfer.md) and [earlier experiments](docs/results/controls-and-text.md). Local pytest export supports reviewed text pairs and binary probability predictors. The Python package is `quietbias`. Install it from this checkout.
+**Your model is accurate. Is it accurate for the right reasons?**
 
-[First experiment](docs/results/initial.md) · [Recorded JSON](docs/results/initial.json) · [Research review](docs/research/related_work.md) · [Roadmap](ROADMAP.md)
+QuietBias tests whether a binary classifier relies on two cues together. Give it predictions for the same examples before and after editing each cue separately and both together. It reports where labels flip, how far probabilities move and which changes appear only in the joint test.
 
-## Run in VS Code
+## Why test pairs?
 
-Open the repository root in VS Code and use a PowerShell terminal. The existing environment needs no activation. From a fresh checkout install Python 3.12 and uv first. On this machine the following restores the locked environment without changing script execution policy.
+A logistic classifier trained with two copies of an unreliable metadata field scored 97.1% on held-out synthetic data. Each copy looked harmless when we counted label flips in isolation.
 
-~~~powershell
-$env:UV_CACHE_DIR = "$PWD\.cache\uv"
-$env:UV_PYTHON_DOWNLOADS = "never"
-uv sync --locked --python "$env:LOCALAPPDATA\Python\pythoncore-3.12-64\python.exe"
-~~~
+| Edit | Label flips out of 1,000 | Mean absolute change in class-1 probability |
+| --- | ---: | ---: |
+| Mask A | 0 | 10.68 percentage points |
+| Mask B | 0 | 10.68 percentage points |
+| Mask both | **263** | **33.78 percentage points** |
 
-For a different Python installation substitute its interpreter path. For offline use after setup, run directly from the environment.
+Each remaining copy kept the classifier on the same side of its decision boundary. Its raw score was still additive. Masking creates inputs outside the training distribution, so this is a sensitivity experiment. [Five-seed analysis](docs/results/initial.md) · [Raw results](docs/results/initial.json)
 
-~~~powershell
-$env:OMP_NUM_THREADS = "1"
-$env:OPENBLAS_NUM_THREADS = "1"
-$env:MKL_NUM_THREADS = "1"
-.\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\ruff.exe check .
-.\.venv\Scripts\ruff.exe format --check .
-.\.venv\Scripts\python.exe -m benchmarks.synthetic
-$r = Get-Content -Raw .\artifacts\synthetic.json | ConvertFrom-Json
-$r.records[2].models.logistic.effects | Format-List
-~~~
+## Try it in a minute
 
-The last command shows seed 0 with two copies. Each record holds one seed and scenario. The optional output argument replaces the default JSON path. Use a new filename to preserve previous runs. Select .venv\Scripts\python.exe for the VS Code interpreter. Where local scripts are enabled, dot-sourcing env.ps1 also configures future model caches.
+Install [uv](https://docs.astral.sh/uv/) and use Python 3.12. Run from a clone of this repository. QuietBias is a research preview available from source.
 
-On Linux with uv and Python 3.12 use `UV_CACHE_DIR=.cache/uv uv sync --locked` then `.venv/bin/python -m benchmarks.synthetic`.
+```sh
+git clone https://github.com/tejaswaghere/QuietBias.git
+cd QuietBias
+uv sync --locked
+uv run --locked quietbias demo
+```
 
-See [status](STATUS.md) for the next case study. No package or dataset has been published.
+The demo trains one CPU-only logistic classifier locally. It uses seed 0 and reproduces **52 joint-only flips out of 200 examples** from the [recorded experiment](docs/results/initial.json). No external dataset, GPU or API key is needed.
 
-## Follow-up experiments
+## Audit your predictions
 
-Run from the project root after setup. The UCI archive is already present locally. On a new machine the conditional download fetches the [attributed SMS corpus](docs/research/data.md).
+Export one row per example. Use the same positive class throughout. The [example CSV](examples/paired.csv) contains hand-written probabilities.
 
-~~~powershell
-.\.venv\Scripts\python.exe -m benchmarks.controls
-.\.venv\Scripts\python.exe -m benchmarks.search
-if (!(Test-Path data/sms.zip)) {
-    New-Item -ItemType Directory -Force data | Out-Null
-    Invoke-WebRequest -UseBasicParsing -Uri 'https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip' -OutFile data/sms.zip
-}
-.\.venv\Scripts\python.exe -m benchmarks.sms
-.\.venv\Scripts\python.exe -m quietbias.check artifacts/sms.json --mode body_only --minimum 1000 --max-flip 0 --max-dp 0
-.\.venv\Scripts\python.exe -m benchmarks.review
-~~~
+```csv
+id,original,a,b,both,label
+joint-only,0.90,0.70,0.65,0.30,1
+cancellation,0.20,0.80,0.75,0.20,0
+```
 
-The example gate checks strict synthetic metadata invariance on every reported seed, with 1,000 required examples per edit. Use --mode full to see a deliberate failure. Exit 0 passes, 1 indicates a threshold violation and 2 reports invalid or insufficient evidence. The gate expects the SMS report schema, including fully applicable edits. It does not verify input provenance. See [review instructions](docs/research/data.md) before editing local verdicts.
+The first prediction changes only when both edits apply. In the second row, each edit flips the label and combining them restores it. QuietBias counts these patterns separately.
 
-## Reviewed edits and trained-model search
+```sh
+uv run quietbias audit examples/paired.csv
+uv run quietbias audit examples/paired.csv --format json --output report.json
+```
 
-The transfer studies generate their own data. The punctuation study and live replay require our private completed review JSON and the original UCI archive. The published-in-workspace summaries omit message text. For this checkout use the following commands.
+IDs must be unique. The four probability columns are required. The optional binary label enables accuracy and macro-F1. Reports contain aggregate metrics and omit IDs. Output files are created exclusively to avoid overwriting earlier results.
 
-~~~powershell
-.\.venv\Scripts\python.exe -m benchmarks.transfer
-.\.venv\Scripts\python.exe -m benchmarks.transfer artifacts/replication.json 200
-.\.venv\Scripts\python.exe -m benchmarks.punctuation
-$env:QUIETBIAS_REVIEW = "artifacts/punctuation-review.json"
-if (!(Test-Path artifacts/test_reviewed.py)) {
-    .\.venv\Scripts\python.exe -m quietbias.regression $env:QUIETBIAS_REVIEW artifacts/test_reviewed.py --minimum 18 --max-flip 0 --max-dp 1 --max-regression 0
-}
-.\.venv\Scripts\python.exe -m pytest -q -p benchmarks.fixtures artifacts/test_reviewed.py
-~~~
+### Use Python
 
-The export refuses to overwrite a file. Its digest pins the accepted pairs. A changed digest requires explicit review before exporting to a new path. The generated test uses the predict_spam and baseline_spam pytest fixtures. Supply callables returning one finite class-1 probability per string in order. The demo compares normalized against ordinary character TF-IDF. A probability strictly above 0.5 predicts class 1. The policy sets an absolute flip limit, a mean absolute probability change limit and an optional increase in flip rate relative to baseline. In this example 1 permits any probability change. This is a demonstration, not a production tolerance.
+```python
+from quietbias import audit
 
-## Unseen-video benchmark
+report = audit(
+    original=[0.90, 0.20],
+    a=[0.70, 0.80],
+    b=[0.65, 0.75],
+    both=[0.30, 0.20],
+    labels=[1, 0],
+)
+print(report.joint_only_flips)  # 1
+print(report.cancellation_flips)  # 1
+```
 
-This independent [YouTube spam study](docs/results/youtube.md) uses the [UCI collection](https://doi.org/10.24432/C58885) without external model weights.
+For live predictions, [run the scikit-learn example](examples/live.py) with `uv run python examples/live.py`. Pass a function that returns one positive-class probability per input to `audit_model`. Keep inputs aligned across all four conditions.
 
-~~~powershell
-if (!(Test-Path data/youtube.zip)) {
-    New-Item -ItemType Directory -Force data | Out-Null
-    Invoke-WebRequest -UseBasicParsing -Uri https://archive.ics.uci.edu/static/public/380/youtube+spam+collection.zip -OutFile data/youtube.zip
-}
-.\.venv\Scripts\python.exe -m benchmarks.youtube
-~~~
+### Check regressions in CI
 
-## Optional ISOT input checks
+```sh
+uv run quietbias audit examples/paired.csv --minimum 4 --max-joint-only 0.25
+```
 
-With the original local train and test CSVs available, use UTF-8 columns title, text and label. Preserve the original label codes. The following command accepts alternate paths as well.
+This illustrates an inclusive limit on a toy fixture. Choose thresholds on development data and freeze them before evaluating a new model.
 
-~~~powershell
-.\.venv\Scripts\python.exe -m benchmarks.isot data/isot/train.csv data/isot/test.csv
-~~~
+| Exit | Meaning |
+| --- | --- |
+| 0 | Report generated and supplied limits satisfied |
+| 1 | Joint-only rate or any edit's flip rate exceeded its limit |
+| 2 | Invalid input, insufficient examples or report write error |
 
-Exit 0 means no case- and whitespace-normalized exact article or body overlap. Exit 1 flags overlap for review. Exit 2 flags invalid input. Inspect within-split duplicates too. The checker reports descriptive Fisher tests for a leading (Reuters) credit followed by a dash within the initial dateline. It assumes independent rows, which duplicates can violate. It cannot rule out paraphrases, time leakage or source confounding. No classifier is run. Provide the exact preprocessing and label mapping before evaluating trained weights.
+[Audit reference](docs/audit.md) · [Reproduce the experiments](docs/reproduction.md) · [Contributing](CONTRIBUTING.md)
+
+## Evidence and limits
+
+- [Search on trained models](docs/results/review-and-transfer.md) found that a promising pair-ranking advantage reversed on new seeds. We include the unsuccessful replication.
+- [Unseen-video spam detection](docs/results/youtube.md) tested real text across five video groups. Two comments flipped only after both edits. Whether the edits preserved meaning remains open.
+- [Controlled metadata and XOR](docs/results/controls-and-text.md) show why association, model sensitivity and undesirable behavior need different evidence.
+
+QuietBias cannot determine whether an edit preserves the true label. Validate changes for your task, check matched controls and evaluate on independent data before calling a dependency a shortcut.
+
+[Research review](docs/research/related_work.md) · [Roadmap](ROADMAP.md) · [MIT license](LICENSE) · [Dataset credits](docs/research/data.md)

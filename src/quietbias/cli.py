@@ -5,7 +5,14 @@ import csv
 from pathlib import Path
 
 from quietbias.audit import AuditReport, audit, audit_model
-from quietbias.exchange import read_plan, score_file, write_requests, write_review
+from quietbias.exchange import (
+    read_examples,
+    read_plan,
+    score_file,
+    write_requests,
+    write_review,
+)
+from quietbias.slices import discover_errors
 
 
 def demo(threshold: float = 0.5) -> AuditReport:
@@ -109,7 +116,34 @@ def main(argv: list[str] | None = None) -> int:
     action.add_argument(
         "--predictions", type=Path, help="JSONL with id and label or probabilities"
     )
+    slices = sub.add_parser(
+        "discover", help="verify text error patterns on independent prediction logs"
+    )
+    slices.add_argument("discovery", type=Path)
+    slices.add_argument("verification", type=Path)
+    slices.add_argument("--minimum", type=int, default=10)
+    slices.add_argument("--features", type=int, default=100)
+    slices.add_argument("--top", type=int, default=5)
+    slices.add_argument(
+        "--private", type=Path, help="new local JSON with potentially sensitive words"
+    )
     args = parser.parse_args(argv)
+    if args.command == "discover":
+        try:
+            report = discover_errors(
+                read_examples(args.discovery),
+                read_examples(args.verification),
+                min_support=args.minimum,
+                max_features=args.features,
+                top_k=args.top,
+            )
+            if args.private:
+                with args.private.open("x", encoding="utf8") as out:
+                    out.write(report.to_json(include_cues=True))
+            print(report.to_json(), end="")
+            return 0
+        except (ValueError, TypeError, OSError) as exc:
+            parser.error(str(exc))
     if args.command == "text":
         try:
             if args.review and not args.predictions:

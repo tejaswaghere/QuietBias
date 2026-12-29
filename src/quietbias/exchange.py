@@ -6,6 +6,7 @@ from dataclasses import asdict
 from hashlib import sha256
 from pathlib import Path
 
+from quietbias.slices import Example
 from quietbias.text import TextPlan, TextReport, plan_text
 
 
@@ -19,6 +20,13 @@ def _read(path: Path) -> Iterator[dict]:
             if not isinstance(record, dict):
                 raise TypeError(f"Expected an object on line {i}")
             yield record
+
+
+def read_examples(path: Path) -> list[Example]:
+    return [
+        Example(row.get("text"), row.get("label"), row.get("prediction"))
+        for row in _read(path)
+    ]
 
 
 def read_plan(path: Path, minimum: int) -> TextPlan:

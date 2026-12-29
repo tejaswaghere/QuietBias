@@ -1,5 +1,7 @@
 # QuietBias status | 2026-12-29
 
+[Error discovery](docs/discover.md) now screens labeled prediction logs and checks single cues and pairs on an independent sample. The [transfer study](docs/results/slices.md) recovered the planted pair in 30/30 runs, with no passing findings in 30 null runs. No pair passed across the eight natural source rotations. Low joint support is the main limitation. Local work only.
+
 The [text scanner](docs/text.md) supports multiclass and hard-label models, inference budgets and local JSONL exchange. The [study](docs/results/text-scan.md) reproduced the two YouTube cases, found 487 joint-only flips for planted fields versus seven for noise and found none on supported natural sentiment pairs. Both new artifacts and the synthetic baseline reproduced excluding timings. 120 tests passed locally.
 
 Added the public paired audit API, CSV command, Markdown and JSON reports, an offline demo and CI limits. Run `uv run quietbias demo` or see the [audit guide](docs/audit.md). GitHub Actions passed on Windows and Linux for the paired CLI. The [stability study](docs/results/stability.md) reproduced on a second run. Use `uv run python examples/rank.py` for a budgeted numeric pair audit.

@@ -5,12 +5,14 @@
 | 0 · Foundation | Complete for initial scope | Local Git, locked CPU setup, reproducible checks, focused review and decision record. |
 | 1 · Synthetic | Initial milestone complete | Compare zero, one and two cues including an unused copy and reversal across trained and known models. Verify effects, costs and reproducible JSON. |
 | 1 · Broader controls | Implemented | Add nuisance, rare and weak cues, partial redundancy, complementary and XOR controls. Verify known effects, matched edits, seed uncertainty and additional model families. |
-| 2 · Discovery | Initial SMS screens implemented | Extract interpretable text candidates. Validate support, effect sizes, multiple testing and ranking on independent splits including nulls. |
+| 2 · Discovery | SMS association and independent text error discovery implemented | Extract interpretable text candidates. Validate support, effect sizes, multiple testing and ranking on independent splits including nulls. |
 | 3 · Text edits | Budgeted paired text scanner implemented, punctuation pilot reviewed | Preserve provenance, reject invalid edits and estimate validity using matched controls and sampled human review. |
 | 4 · Search | Shuffle stability and numeric pair ranking complete, external evaluation pending | Compare random, exhaustive and adaptive recovery at equal budgets. Measure precision, recall, false discoveries, time and peak memory. |
 | 5 · Real evaluation | SMS, YouTube and cross-domain sentiment pilots complete, ISOT optional | Verify licenses, start with 20 Newsgroups, then ISOT and reviews. Compare traditional and transformer models on held-out shifts and groups. |
 | 6 · Verification and mitigation | Paired replication and two preprocessing pilots | Paired uncertainty, independent replication, ablations and before/after transfer results including failures. |
-| 7 · Developer tools | Multiclass text scan, private review, JSONL exchange, paired API, CSV CLI, reports, pytest export and baseline comparison | Reviewed findings produce repeatable pytest checks, version comparisons, reports and documented CLI exit codes. |
+| 7 · Developer tools | Error discovery from labeled logs, multiclass text scan, private review, JSONL exchange, paired API, CSV CLI, reports, pytest export and baseline comparison | Reviewed findings produce repeatable pytest checks, version comparisons, reports and documented CLI exit codes. |
 | 8 · Release preparation | QuietBias selected, release pending | Audited licenses, GitHub and PyPI name checks, reproducible demo, complete documentation and explicit release approval. |
+
+Next, compare feature selection by cross-source coverage on development sources against frequency ranking. Freeze both before using fresh verification data. Measure unsupported proposals and inspect label mix before proposing edits.
 
 Consider multimodal work only after text evaluation matures.

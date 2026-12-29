@@ -1,5 +1,7 @@
 # Reproducing QuietBias experiments
 
+See the [coverage comparison](results/coverage.md#reproduce) for ranking and transfer to SMS.
+
 See the [error discovery study](results/slices.md#reproduce) for independent log verification.
 
 See the [text scan study](results/text-scan.md#reproduction) for the held-out YouTube replay and review benchmarks.

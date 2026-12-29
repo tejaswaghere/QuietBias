@@ -1,0 +1,448 @@
+{
+  "runs": [
+    {
+      "video": "Youtube01-Psy",
+      "train": 1294,
+      "dev": 340,
+      "coverage": 500,
+      "test": 500,
+      "calls": 2,
+      "rows": 840,
+      "sms_errors": 120,
+      "results": {
+        "gap": {
+          "pairs": 5,
+          "supported": 0,
+          "positive": 0,
+          "holm": 0,
+          "label_prevalence_ranges": [],
+          "target": null,
+          "followup": []
+        },
+        "support": {
+          "pairs": 5,
+          "supported": 4,
+          "positive": 3,
+          "holm": 1,
+          "label_prevalence_ranges": [
+            0.35443037974683544,
+            0.24242424242424243,
+            0.18725099601593626
+          ],
+          "target": null,
+          "followup": [
+            {
+              "holm": 0.0383805686041783,
+              "pooled": {
+                "cells": [
+                  {
+                    "errors": 17,
+                    "n": 37
+                  },
+                  {
+                    "errors": 9,
+                    "n": 52
+                  },
+                  {
+                    "errors": 35,
+                    "n": 160
+                  },
+                  {
+                    "errors": 59,
+                    "n": 251
+                  }
+                ],
+                "gap": 0.22439969850328417
+              },
+              "by_label": {
+                "0": {
+                  "cells": [
+                    {
+                      "errors": 17,
+                      "n": 37
+                    },
+                    {
+                      "errors": 7,
+                      "n": 43
+                    },
+                    {
+                      "errors": 33,
+                      "n": 158
+                    },
+                    {
+                      "errors": 34,
+                      "n": 204
+                    }
+                  ],
+                  "gap": 0.2505986999657886
+                },
+                "1": {
+                  "cells": [
+                    {
+                      "errors": 0,
+                      "n": 0
+                    },
+                    {
+                      "errors": 2,
+                      "n": 9
+                    },
+                    {
+                      "errors": 2,
+                      "n": 2
+                    },
+                    {
+                      "errors": 25,
+                      "n": 47
+                    }
+                  ],
+                  "gap": null
+                }
+              }
+            }
+          ]
+        },
+        "coverage": {
+          "pairs": 5,
+          "supported": 5,
+          "positive": 3,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.2793330588719638,
+            0.14814814814814814,
+            0.12316561844863731
+          ],
+          "target": null,
+          "followup": []
+        }
+      }
+    },
+    {
+      "video": "Youtube02-KatyPerry",
+      "train": 1303,
+      "dev": 331,
+      "coverage": 500,
+      "test": 500,
+      "calls": 2,
+      "rows": 831,
+      "sms_errors": 125,
+      "results": {
+        "gap": {
+          "pairs": 5,
+          "supported": 2,
+          "positive": 2,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.15680056377730797,
+            0.13405088062622308
+          ],
+          "target": null,
+          "followup": []
+        },
+        "support": {
+          "pairs": 5,
+          "supported": 5,
+          "positive": 4,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.2589098532494759,
+            0.1842231842231842,
+            0.06735566642908054,
+            0.216660577274388
+          ],
+          "target": null,
+          "followup": []
+        },
+        "coverage": {
+          "pairs": 5,
+          "supported": 4,
+          "positive": 4,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.15680056377730797,
+            0.13405088062622308,
+            0.14634146341463414,
+            0.3369815668202765
+          ],
+          "target": null,
+          "followup": []
+        }
+      }
+    },
+    {
+      "video": "Youtube03-LMFAO",
+      "train": 1322,
+      "dev": 312,
+      "coverage": 500,
+      "test": 500,
+      "calls": 2,
+      "rows": 812,
+      "sms_errors": 119,
+      "results": {
+        "gap": {
+          "pairs": 5,
+          "supported": 1,
+          "positive": 0,
+          "holm": 0,
+          "label_prevalence_ranges": [],
+          "target": null,
+          "followup": []
+        },
+        "support": {
+          "pairs": 5,
+          "supported": 4,
+          "positive": 3,
+          "holm": 1,
+          "label_prevalence_ranges": [
+            0.21458541458541458,
+            0.20214892553723135,
+            0.45763546798029553
+          ],
+          "target": null,
+          "followup": [
+            {
+              "holm": 0.043042252662774685,
+              "pooled": {
+                "cells": [
+                  {
+                    "errors": 32,
+                    "n": 64
+                  },
+                  {
+                    "errors": 26,
+                    "n": 92
+                  },
+                  {
+                    "errors": 20,
+                    "n": 83
+                  },
+                  {
+                    "errors": 41,
+                    "n": 261
+                  }
+                ],
+                "gap": 0.2173913043478261
+              },
+              "by_label": {
+                "0": {
+                  "cells": [
+                    {
+                      "errors": 24,
+                      "n": 50
+                    },
+                    {
+                      "errors": 16,
+                      "n": 66
+                    },
+                    {
+                      "errors": 15,
+                      "n": 72
+                    },
+                    {
+                      "errors": 30,
+                      "n": 240
+                    }
+                  ],
+                  "gap": 0.23757575757575755
+                },
+                "1": {
+                  "cells": [
+                    {
+                      "errors": 8,
+                      "n": 14
+                    },
+                    {
+                      "errors": 10,
+                      "n": 26
+                    },
+                    {
+                      "errors": 5,
+                      "n": 11
+                    },
+                    {
+                      "errors": 11,
+                      "n": 21
+                    }
+                  ],
+                  "gap": 0.04761904761904756
+                }
+              }
+            }
+          ]
+        },
+        "coverage": {
+          "pairs": 5,
+          "supported": 4,
+          "positive": 1,
+          "holm": 1,
+          "label_prevalence_ranges": [
+            0.20214892553723135
+          ],
+          "target": null,
+          "followup": [
+            {
+              "holm": 0.03825978014468861,
+              "pooled": {
+                "cells": [
+                  {
+                    "errors": 32,
+                    "n": 64
+                  },
+                  {
+                    "errors": 26,
+                    "n": 92
+                  },
+                  {
+                    "errors": 20,
+                    "n": 83
+                  },
+                  {
+                    "errors": 41,
+                    "n": 261
+                  }
+                ],
+                "gap": 0.2173913043478261
+              },
+              "by_label": {
+                "0": {
+                  "cells": [
+                    {
+                      "errors": 24,
+                      "n": 50
+                    },
+                    {
+                      "errors": 16,
+                      "n": 66
+                    },
+                    {
+                      "errors": 15,
+                      "n": 72
+                    },
+                    {
+                      "errors": 30,
+                      "n": 240
+                    }
+                  ],
+                  "gap": 0.23757575757575755
+                },
+                "1": {
+                  "cells": [
+                    {
+                      "errors": 8,
+                      "n": 14
+                    },
+                    {
+                      "errors": 10,
+                      "n": 26
+                    },
+                    {
+                      "errors": 5,
+                      "n": 11
+                    },
+                    {
+                      "errors": 11,
+                      "n": 21
+                    }
+                  ],
+                  "gap": 0.04761904761904756
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "video": "Youtube04-Eminem",
+      "train": 1294,
+      "dev": 340,
+      "coverage": 500,
+      "test": 500,
+      "calls": 2,
+      "rows": 840,
+      "sms_errors": 137,
+      "results": {
+        "gap": {
+          "pairs": 5,
+          "supported": 1,
+          "positive": 1,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.2097902097902098
+          ],
+          "target": null,
+          "followup": []
+        },
+        "support": {
+          "pairs": 5,
+          "supported": 3,
+          "positive": 1,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.21108656356698136
+          ],
+          "target": null,
+          "followup": []
+        },
+        "coverage": {
+          "pairs": 5,
+          "supported": 3,
+          "positive": 1,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.2097902097902098
+          ],
+          "target": null,
+          "followup": []
+        }
+      }
+    },
+    {
+      "video": "Youtube05-Shakira",
+      "train": 1362,
+      "dev": 272,
+      "coverage": 500,
+      "test": 500,
+      "calls": 2,
+      "rows": 772,
+      "sms_errors": 114,
+      "results": {
+        "gap": {
+          "pairs": 5,
+          "supported": 3,
+          "positive": 2,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.09702938327413625,
+            0.27238403451995685
+          ],
+          "target": null,
+          "followup": []
+        },
+        "support": {
+          "pairs": 5,
+          "supported": 3,
+          "positive": 2,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.17428571428571427,
+            0.2222222222222222
+          ],
+          "target": null,
+          "followup": []
+        },
+        "coverage": {
+          "pairs": 5,
+          "supported": 4,
+          "positive": 1,
+          "holm": 0,
+          "label_prevalence_ranges": [
+            0.09702938327413625
+          ],
+          "target": null,
+          "followup": []
+        }
+      }
+    }
+  ],
+  "seconds": 1.150294600000052
+}

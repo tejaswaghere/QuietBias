@@ -13,6 +13,6 @@
 | 7 · Developer tools | Error discovery from labeled logs, multiclass text scan, private review, JSONL exchange, paired API, CSV CLI, reports, pytest export and baseline comparison | Reviewed findings produce repeatable pytest checks, version comparisons, reports and documented CLI exit codes. |
 | 8 · Release preparation | QuietBias selected, release pending | Audited licenses, GitHub and PyPI name checks, reproducible demo, complete documentation and explicit release approval. |
 
-Next, compare feature selection by cross-source coverage on development sources against frequency ranking. Freeze both before using fresh verification data. Measure unsupported proposals and inspect label mix before proposing edits.
+Compared gap, support and unlabeled reference coverage on a fixed feature pool, including a cross-channel test and label diagnostics. Next, test length and topic confounding on independent sources before interpreting the two SMS leads. Keep ranking choices separate from final verification.
 
 Consider multimodal work only after text evaluation matures.

@@ -66,7 +66,9 @@ def unique(parts: list[list[reviews.Review | youtube.Comment]]) -> list[list]:
     return result
 
 
-def transfer(groups: dict[str, list], start: int) -> dict:
+def prepare(
+    groups: dict[str, list], start: int
+) -> tuple[str, str, list[str], list[Example], list[Example]]:
     names = sorted(groups)
     test, dev = names[start], names[(start + 1) % len(names)]
     train = [r for name in names if name not in (dev, test) for r in groups[name]]
@@ -83,7 +85,18 @@ def transfer(groups: dict[str, list], start: int) -> dict:
         y = model.predict([r.text for r in rows])
         return [Example(r.text, label(r), int(p)) for r, p in zip(rows, y, strict=True)]
 
-    report = discover_errors(predict(discovery), predict(verification))
+    return (
+        dev,
+        test,
+        [r.text for r in training],
+        predict(discovery),
+        predict(verification),
+    )
+
+
+def transfer(groups: dict[str, list], start: int) -> dict:
+    dev, test, training, discovery, verification = prepare(groups, start)
+    report = discover_errors(discovery, verification)
     return {
         "dev": dev,
         "test": test,

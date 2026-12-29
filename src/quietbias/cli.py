@@ -8,6 +8,7 @@ from quietbias.audit import AuditReport, audit, audit_model
 from quietbias.exchange import (
     read_examples,
     read_plan,
+    read_texts,
     score_file,
     write_requests,
     write_review,
@@ -121,6 +122,12 @@ def main(argv: list[str] | None = None) -> int:
     )
     slices.add_argument("discovery", type=Path)
     slices.add_argument("verification", type=Path)
+    slices.add_argument(
+        "--ranking", choices=["gap", "support", "coverage"], default="gap"
+    )
+    slices.add_argument(
+        "--coverage", type=Path, help="separate text-only JSONL for coverage ranking"
+    )
     slices.add_argument("--minimum", type=int, default=10)
     slices.add_argument("--features", type=int, default=100)
     slices.add_argument("--top", type=int, default=5)
@@ -136,6 +143,8 @@ def main(argv: list[str] | None = None) -> int:
                 min_support=args.minimum,
                 max_features=args.features,
                 top_k=args.top,
+                ranking=args.ranking,
+                coverage=read_texts(args.coverage) if args.coverage else None,
             )
             if args.private:
                 with args.private.open("x", encoding="utf8") as out:

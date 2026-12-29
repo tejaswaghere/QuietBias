@@ -22,6 +22,10 @@ def _read(path: Path) -> Iterator[dict]:
             yield record
 
 
+def read_texts(path: Path) -> list[str]:
+    return [row.get("text") for row in _read(path)]
+
+
 def read_examples(path: Path) -> list[Example]:
     return [
         Example(row.get("text"), row.get("label"), row.get("prediction"))

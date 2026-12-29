@@ -1,5 +1,7 @@
 # QuietBias status | 2026-12-29
 
+[Coverage ranking and label diagnostics](docs/results/coverage.md) are available locally. Support ranking made 36/40 earlier pairs testable versus 14/40 for gap. On SMS, support and coverage made 19/25 and 20/25 pairs testable. Two distinct leads failed correction across runs. All 140 tests passed locally and both new studies reproduced excluding timings. A misleading reference lost every planted target. The default remains gap.
+
 [Error discovery](docs/discover.md) now screens labeled prediction logs and checks single cues and pairs on an independent sample. The [transfer study](docs/results/slices.md) recovered the planted pair in 30/30 runs, with no passing findings in 30 null runs. No pair passed across the eight natural source rotations. Low joint support is the main limitation. Local work only.
 
 The [text scanner](docs/text.md) supports multiclass and hard-label models, inference budgets and local JSONL exchange. The [study](docs/results/text-scan.md) reproduced the two YouTube cases, found 487 joint-only flips for planted fields versus seven for noise and found none on supported natural sentiment pairs. Both new artifacts and the synthetic baseline reproduced excluding timings. 120 tests passed locally.

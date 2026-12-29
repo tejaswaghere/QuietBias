@@ -36,6 +36,29 @@ for finding in report.findings:
         ]
 ```
 
+## Choose how to rank candidates
+
+Use the default `--ranking gap` to focus on large discovery error differences. Choose `--ranking support` when many pairs lack enough examples to verify. It favors larger comparison groups and can miss rare failures.
+
+If you have an independent sample of text resembling the destination, use one JSON object such as `{"text":"email ticket73 north"}` per line. No labels or predictions are needed for this sample.
+
+```sh
+uv run quietbias discover artifacts/dev.jsonl artifacts/test.jsonl --ranking coverage --coverage artifacts/reference.jsonl --private artifacts/local.json
+```
+
+Coverage gives first priority to candidates with at least the minimum count in each reference cell. Other candidates can fill unused slots. Check `coverage_counts` in cell order for each result. Keep all three samples disjoint. A poor reference can hide important failures. Decide on one ranking before inspecting verification outcomes.
+
+For a private breakdown of the same four groups by true class in Python, use
+
+```python
+report = discover_errors(dev, test, ranking="coverage", coverage=reference_texts)
+for finding in report.findings:
+    for label, group in finding.by_label(test, min_support=report.minimum).items():
+        print(label, group.cells, group.gap)
+```
+
+These class-specific gaps are descriptive. A missing gap means too few examples in at least one cell of that class. See the [SMS case study](results/coverage.md) for an example where legitimate messages were frequently marked as spam.
+
 ## Read a result
 
 - Cells give errors and total rows. Singles compare present with absent. Pairs compare both with A only, B only and neither. The gap is the target error rate minus the highest comparison rate. A gap of 0.12 means 12 percentage points.

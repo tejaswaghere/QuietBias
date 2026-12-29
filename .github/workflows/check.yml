@@ -22,4 +22,5 @@ jobs:
       - run: uv run --locked quietbias audit examples/paired.csv --minimum 4 --max-joint-only 0.25
       - run: uv run --locked python examples/live.py
       - run: uv run --locked python examples/rank.py
+      - run: uv run --locked python examples/text_scan.py
       - run: uv build --wheel

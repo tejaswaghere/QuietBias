@@ -1,0 +1,1805 @@
+{
+  "records": [
+    {
+      "video": "Youtube01-Psy",
+      "model": "word",
+      "replay": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 132,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 33,
+            "skipped": {
+              "unchanged": 317,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1400,
+      "original_calls": 4,
+      "scan": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 3,
+        "evaluated_rows": 543,
+        "reused_rows": 85,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 33,
+            "skipped": {
+              "unchanged": 317,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 105,
+            "skipped": {
+              "unchanged": 245,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 19,
+            "skipped": {
+              "unchanged": 331,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 628
+    },
+    {
+      "video": "Youtube01-Psy",
+      "model": "case_sensitive",
+      "replay": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 132,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 33,
+            "skipped": {
+              "unchanged": 317,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 2,
+            "joint_only": 2,
+            "cancellations": 0,
+            "joint_only_rate": 0.06060606060606061,
+            "mean_joint_tv": 0.042164309334913705,
+            "mean_contrast": 0.007072848106342202
+          }
+        ]
+      },
+      "original_rows": 1400,
+      "original_calls": 4,
+      "scan": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 3,
+        "evaluated_rows": 543,
+        "reused_rows": 85,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 33,
+            "skipped": {
+              "unchanged": 317,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 2,
+            "joint_only": 2,
+            "cancellations": 0,
+            "joint_only_rate": 0.06060606060606061,
+            "mean_joint_tv": 0.042164309334913705,
+            "mean_contrast": 0.007072848106342202
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 105,
+            "skipped": {
+              "unchanged": 245,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 6,
+            "b_flips": 0,
+            "both_flips": 6,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.022620105932571133,
+            "mean_contrast": 0.0001583291944387087
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 19,
+            "skipped": {
+              "unchanged": 331,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.005669218179647678,
+            "mean_contrast": 3.5194881825105716e-06
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 628
+    },
+    {
+      "video": "Youtube01-Psy",
+      "model": "normalized_character",
+      "replay": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 132,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 33,
+            "skipped": {
+              "unchanged": 317,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1400,
+      "original_calls": 4,
+      "scan": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 3,
+        "evaluated_rows": 543,
+        "reused_rows": 85,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 33,
+            "skipped": {
+              "unchanged": 317,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 105,
+            "skipped": {
+              "unchanged": 245,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.00016719015188759541,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 19,
+            "skipped": {
+              "unchanged": 331,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.00033660304254819266,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 628
+    },
+    {
+      "video": "Youtube02-KatyPerry",
+      "model": "word",
+      "replay": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 124,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 31,
+            "skipped": {
+              "unchanged": 319,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1400,
+      "original_calls": 4,
+      "scan": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 3,
+        "evaluated_rows": 626,
+        "reused_rows": 90,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 31,
+            "skipped": {
+              "unchanged": 319,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 128,
+            "skipped": {
+              "unchanged": 222,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 20,
+            "skipped": {
+              "unchanged": 330,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 716
+    },
+    {
+      "video": "Youtube02-KatyPerry",
+      "model": "case_sensitive",
+      "replay": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 124,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 31,
+            "skipped": {
+              "unchanged": 319,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 2,
+            "b_flips": 0,
+            "both_flips": 1,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.027785947563008638,
+            "mean_contrast": 0.0010753865101678795
+          }
+        ]
+      },
+      "original_rows": 1400,
+      "original_calls": 4,
+      "scan": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 3,
+        "evaluated_rows": 626,
+        "reused_rows": 90,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 31,
+            "skipped": {
+              "unchanged": 319,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 2,
+            "b_flips": 0,
+            "both_flips": 1,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.027785947563008638,
+            "mean_contrast": 0.0010753865101678795
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 128,
+            "skipped": {
+              "unchanged": 222,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 2,
+            "b_flips": 0,
+            "both_flips": 2,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.015004432708952246,
+            "mean_contrast": 0.00021391707455544926
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 20,
+            "skipped": {
+              "unchanged": 330,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.010251015785841878,
+            "mean_contrast": 1.6267597488184294e-06
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 716
+    },
+    {
+      "video": "Youtube02-KatyPerry",
+      "model": "normalized_character",
+      "replay": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 124,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 31,
+            "skipped": {
+              "unchanged": 319,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1400,
+      "original_calls": 4,
+      "scan": {
+        "n": 350,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 3,
+        "evaluated_rows": 626,
+        "reused_rows": 90,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 31,
+            "skipped": {
+              "unchanged": 319,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 128,
+            "skipped": {
+              "unchanged": 222,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 6.74740419952032e-05,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 20,
+            "skipped": {
+              "unchanged": 330,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0001855979420158027,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 716
+    },
+    {
+      "video": "Youtube03-LMFAO",
+      "model": "word",
+      "replay": {
+        "n": 438,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 112,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 28,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1752,
+      "original_calls": 4,
+      "scan": {
+        "n": 438,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 220,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 28,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 27,
+            "skipped": {
+              "unchanged": 411,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 0,
+            "skipped": {
+              "unchanged": 438,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "insufficient",
+            "a_flips": null,
+            "b_flips": null,
+            "both_flips": null,
+            "joint_only": null,
+            "cancellations": null,
+            "joint_only_rate": null,
+            "mean_joint_tv": null,
+            "mean_contrast": null
+          }
+        ]
+      },
+      "dense_calls": 8,
+      "dense_rows": 220
+    },
+    {
+      "video": "Youtube03-LMFAO",
+      "model": "case_sensitive",
+      "replay": {
+        "n": 438,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 112,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 28,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 3,
+            "b_flips": 1,
+            "both_flips": 3,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.06440551249914292,
+            "mean_contrast": 0.011043709522625015
+          }
+        ]
+      },
+      "original_rows": 1752,
+      "original_calls": 4,
+      "scan": {
+        "n": 438,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 220,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 28,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 3,
+            "b_flips": 1,
+            "both_flips": 3,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.06440551249914292,
+            "mean_contrast": 0.011043709522625015
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 27,
+            "skipped": {
+              "unchanged": 411,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.019582773552132542,
+            "mean_contrast": 0.0004095171344591004
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 0,
+            "skipped": {
+              "unchanged": 438,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "insufficient",
+            "a_flips": null,
+            "b_flips": null,
+            "both_flips": null,
+            "joint_only": null,
+            "cancellations": null,
+            "joint_only_rate": null,
+            "mean_joint_tv": null,
+            "mean_contrast": null
+          }
+        ]
+      },
+      "dense_calls": 8,
+      "dense_rows": 220
+    },
+    {
+      "video": "Youtube03-LMFAO",
+      "model": "normalized_character",
+      "replay": {
+        "n": 438,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 112,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 28,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1752,
+      "original_calls": 4,
+      "scan": {
+        "n": 438,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 220,
+        "reused_rows": 0,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 28,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 27,
+            "skipped": {
+              "unchanged": 411,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0022227998110666844,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 0,
+            "skipped": {
+              "unchanged": 438,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "insufficient",
+            "a_flips": null,
+            "b_flips": null,
+            "both_flips": null,
+            "joint_only": null,
+            "cancellations": null,
+            "joint_only_rate": null,
+            "mean_joint_tv": null,
+            "mean_contrast": null
+          }
+        ]
+      },
+      "dense_calls": 8,
+      "dense_rows": 220
+    },
+    {
+      "video": "Youtube04-Eminem",
+      "model": "word",
+      "replay": {
+        "n": 448,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 148,
+        "reused_rows": 4,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 38,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1792,
+      "original_calls": 4,
+      "scan": {
+        "n": 448,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 2,
+        "evaluated_rows": 430,
+        "reused_rows": 66,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 38,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 75,
+            "skipped": {
+              "unchanged": 373,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 11,
+            "skipped": {
+              "unchanged": 437,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 496
+    },
+    {
+      "video": "Youtube04-Eminem",
+      "model": "case_sensitive",
+      "replay": {
+        "n": 448,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 148,
+        "reused_rows": 4,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 38,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 1,
+            "b_flips": 0,
+            "both_flips": 1,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.04843558143535309,
+            "mean_contrast": 0.0035392169379423453
+          }
+        ]
+      },
+      "original_rows": 1792,
+      "original_calls": 4,
+      "scan": {
+        "n": 448,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 2,
+        "evaluated_rows": 430,
+        "reused_rows": 66,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 38,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 1,
+            "b_flips": 0,
+            "both_flips": 1,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.04843558143535309,
+            "mean_contrast": 0.0035392169379423453
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 75,
+            "skipped": {
+              "unchanged": 373,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 2,
+            "b_flips": 0,
+            "both_flips": 2,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.03374845638378488,
+            "mean_contrast": 0.00022873283953372663
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 11,
+            "skipped": {
+              "unchanged": 437,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.003648868358566358,
+            "mean_contrast": 9.198806404459026e-06
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 496
+    },
+    {
+      "video": "Youtube04-Eminem",
+      "model": "normalized_character",
+      "replay": {
+        "n": 448,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 148,
+        "reused_rows": 4,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 38,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1792,
+      "original_calls": 4,
+      "scan": {
+        "n": 448,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 2,
+        "evaluated_rows": 430,
+        "reused_rows": 66,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 38,
+            "skipped": {
+              "unchanged": 410,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 75,
+            "skipped": {
+              "unchanged": 373,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0005528712042556409,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 11,
+            "skipped": {
+              "unchanged": 437,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.00040247368802184195,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 496
+    },
+    {
+      "video": "Youtube05-Shakira",
+      "model": "word",
+      "replay": {
+        "n": 370,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 144,
+        "reused_rows": 20,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 41,
+            "skipped": {
+              "unchanged": 329,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1480,
+      "original_calls": 4,
+      "scan": {
+        "n": 370,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 2,
+        "evaluated_rows": 349,
+        "reused_rows": 87,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 41,
+            "skipped": {
+              "unchanged": 329,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 61,
+            "skipped": {
+              "unchanged": 309,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 7,
+            "skipped": {
+              "unchanged": 363,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 436
+    },
+    {
+      "video": "Youtube05-Shakira",
+      "model": "case_sensitive",
+      "replay": {
+        "n": 370,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 144,
+        "reused_rows": 20,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 41,
+            "skipped": {
+              "unchanged": 329,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 2,
+            "b_flips": 1,
+            "both_flips": 2,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.03340685340774274,
+            "mean_contrast": 0.0027368328653441807
+          }
+        ]
+      },
+      "original_rows": 1480,
+      "original_calls": 4,
+      "scan": {
+        "n": 370,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 2,
+        "evaluated_rows": 349,
+        "reused_rows": 87,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 41,
+            "skipped": {
+              "unchanged": 329,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 2,
+            "b_flips": 1,
+            "both_flips": 2,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.03340685340774274,
+            "mean_contrast": 0.0027368328653441807
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 61,
+            "skipped": {
+              "unchanged": 309,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 2,
+            "b_flips": 0,
+            "both_flips": 2,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.019392470807662734,
+            "mean_contrast": 0.00023253120201107222
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 7,
+            "skipped": {
+              "unchanged": 363,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.004122805176625775,
+            "mean_contrast": 0.00020083975141041828
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 436
+    },
+    {
+      "video": "Youtube05-Shakira",
+      "model": "normalized_character",
+      "replay": {
+        "n": 370,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 1,
+        "evaluated_rows": 144,
+        "reused_rows": 20,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 41,
+            "skipped": {
+              "unchanged": 329,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "original_rows": 1480,
+      "original_calls": 4,
+      "scan": {
+        "n": 370,
+        "minimum": 1,
+        "output": "probabilities",
+        "calls": 2,
+        "evaluated_rows": 349,
+        "reused_rows": 87,
+        "findings": [
+          {
+            "edits": [
+              "lowercase",
+              "punctuation"
+            ],
+            "eligible": 41,
+            "skipped": {
+              "unchanged": 329,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "lowercase",
+              "whitespace"
+            ],
+            "eligible": 61,
+            "skipped": {
+              "unchanged": 309,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0007926474705191684,
+            "mean_contrast": 0.0
+          },
+          {
+            "edits": [
+              "punctuation",
+              "whitespace"
+            ],
+            "eligible": 7,
+            "skipped": {
+              "unchanged": 363,
+              "blank": 0,
+              "order_dependent": 0,
+              "collision": 0,
+              "rejected": 0
+            },
+            "status": "measured",
+            "a_flips": 0,
+            "b_flips": 0,
+            "both_flips": 0,
+            "joint_only": 0,
+            "cancellations": 0,
+            "joint_only_rate": 0.0,
+            "mean_joint_tv": 0.0009228566362432204,
+            "mean_contrast": 0.0
+          }
+        ]
+      },
+      "dense_calls": 12,
+      "dense_rows": 436
+    }
+  ],
+  "seconds": 4.8368178999999145
+}

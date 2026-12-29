@@ -5,6 +5,7 @@ import csv
 from pathlib import Path
 
 from quietbias.audit import AuditReport, audit, audit_model
+from quietbias.exchange import read_plan, score_file, write_requests, write_review
 
 
 def demo(threshold: float = 0.5) -> AuditReport:
@@ -86,7 +87,55 @@ def main(argv: list[str] | None = None) -> int:
         "audit", parents=[common], help="score a CSV of aligned probabilities"
     )
     csv_parser.add_argument("csv", type=Path)
+    text_parser = sub.add_parser(
+        "text", help="prepare text probes or join external predictions"
+    )
+    text_parser.add_argument(
+        "input", type=Path, help="JSONL with one text field per row"
+    )
+    text_parser.add_argument("--minimum", type=int, default=10)
+    text_parser.add_argument(
+        "--format", choices=["json", "markdown"], default="markdown"
+    )
+    text_parser.add_argument(
+        "--review",
+        type=Path,
+        help="with --predictions, write private joint-only cases to a new JSONL file",
+    )
+    action = text_parser.add_mutually_exclusive_group()
+    action.add_argument(
+        "--requests", type=Path, help="write a new private JSONL file containing text"
+    )
+    action.add_argument(
+        "--predictions", type=Path, help="JSONL with id and label or probabilities"
+    )
     args = parser.parse_args(argv)
+    if args.command == "text":
+        try:
+            if args.review and not args.predictions:
+                parser.error("--review requires --predictions")
+            plan = read_plan(args.input, args.minimum)
+            if not plan.requests:
+                parser.exit(
+                    2, "No pair meets minimum support. No predictions needed.\n"
+                )
+            if args.predictions:
+                report = score_file(plan, args.predictions)
+                if args.review:
+                    write_review(plan, report, args.review)
+                print(
+                    report.to_json() if args.format == "json" else report.to_markdown(),
+                    end="",
+                )
+            else:
+                if args.requests:
+                    write_requests(plan, args.requests)
+                print(
+                    f"{plan.n} documents, {len(plan.requests)} unique predictions required"
+                )
+            return 0
+        except (ValueError, TypeError, OSError, OverflowError) as exc:
+            parser.error(str(exc))
     if not 0 < args.threshold < 1:
         parser.error("Use a threshold strictly between 0 and 1")
     if args.minimum < 1 or any(

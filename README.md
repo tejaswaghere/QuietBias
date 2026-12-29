@@ -6,7 +6,7 @@
 
 **Your model is accurate. Is it accurate for the right reasons?**
 
-QuietBias tests whether a binary classifier relies on two cues together. Give it predictions for the same examples before and after editing each cue separately and both together. It reports where labels flip, how far probabilities move and which changes appear only in the joint test.
+QuietBias tests how a classifier responds when two cues change together. Scan text with a binary or multiclass model, supply labels from an external service, or audit four sets of binary probabilities. See which decisions change only when both cues are edited.
 
 ## Why test pairs?
 
@@ -33,7 +33,22 @@ uv run --locked quietbias demo
 
 The demo trains one CPU-only logistic classifier locally. It uses seed 0 and reproduces **52 joint-only flips out of 200 examples** from the [recorded experiment](docs/results/initial.json). No external dataset, GPU or API key is needed.
 
-## Audit your predictions
+## Scan text with your own model
+
+Run `uv run --locked python examples/text_scan.py` for an offline three-class ticket router. With your own fitted classifier and documents, start with
+
+```python
+from quietbias import plan_text
+
+plan = plan_text(documents, min_support=10)
+print(len(plan.requests))  # unique strings before any inference
+report = plan.run(model.predict_proba, max_rows=5000)
+print(report.to_markdown())
+```
+
+For labels alone use `plan.run(model.predict, output="labels")`. The [text guide](docs/text.md) covers custom edits, JSONL exchange, skipped cases and private review. [Experiments on reviews and YouTube](docs/results/text-scan.md) show where pairs add information and where they found nothing.
+
+## Audit binary predictions
 
 Export one row per example. Use the same positive class throughout. The [example CSV](examples/paired.csv) contains hand-written probabilities.
 

@@ -1,0 +1,2202 @@
+{
+  "digest": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+  "counts": {
+    "0": 1000,
+    "1": 1000,
+    "2": 1000
+  },
+  "unique_groups": 2979,
+  "routing": [
+    {
+      "seed": 0,
+      "train": 2400,
+      "models": {
+        "full": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.9616666666666667,
+            "macro_f1": 0.961682170937275
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.12333333333333334,
+            "macro_f1": 0.12289846162281509
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6592,
+            "reused_rows": 7808,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 33,
+                "b_flips": 35,
+                "both_flips": 120,
+                "joint_only": 101,
+                "cancellations": 0,
+                "joint_only_rate": 0.16833333333333333,
+                "mean_joint_tv": 0.36903745843274566,
+                "mean_contrast": 0.1428586047921213
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 33,
+                "b_flips": 2,
+                "both_flips": 35,
+                "joint_only": 3,
+                "cancellations": 0,
+                "joint_only_rate": 0.005,
+                "mean_joint_tv": 0.14717254284046102,
+                "mean_contrast": 0.00729864111262671
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 33,
+                "b_flips": 3,
+                "both_flips": 33,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.1471073895884309,
+                "mean_contrast": 0.006680217226878004
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 35,
+                "b_flips": 2,
+                "both_flips": 36,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.1460900203526981,
+                "mean_contrast": 0.007135808211344837
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 35,
+                "b_flips": 3,
+                "both_flips": 37,
+                "joint_only": 2,
+                "cancellations": 0,
+                "joint_only_rate": 0.0033333333333333335,
+                "mean_joint_tv": 0.14634814115796027,
+                "mean_contrast": 0.006594962780274609
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 2,
+                "b_flips": 3,
+                "both_flips": 5,
+                "joint_only": 3,
+                "cancellations": 0,
+                "joint_only_rate": 0.005,
+                "mean_joint_tv": 0.010832181355134661,
+                "mean_contrast": 0.00032705909531207517
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7792
+        },
+        "body_only": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.8466666666666667,
+            "macro_f1": 0.8467100753040925
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.8466666666666667,
+            "macro_f1": 0.8467100753040925
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6592,
+            "reused_rows": 7808,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7792
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "train": 2400,
+      "models": {
+        "full": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.9666666666666667,
+            "macro_f1": 0.9666572464619829
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.10333333333333333,
+            "macro_f1": 0.10329579728338688
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6593,
+            "reused_rows": 7807,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 45,
+                "b_flips": 36,
+                "both_flips": 91,
+                "joint_only": 79,
+                "cancellations": 0,
+                "joint_only_rate": 0.13166666666666665,
+                "mean_joint_tv": 0.3684084709178812,
+                "mean_contrast": 0.14607981510330909
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 45,
+                "b_flips": 1,
+                "both_flips": 45,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.14188886401469222,
+                "mean_contrast": 0.005338576106083894
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 45,
+                "b_flips": 1,
+                "both_flips": 46,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.1427428927123526,
+                "mean_contrast": 0.007175153279919087
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 36,
+                "b_flips": 1,
+                "both_flips": 37,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.15265469245274024,
+                "mean_contrast": 0.005789331002487001
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 36,
+                "b_flips": 1,
+                "both_flips": 38,
+                "joint_only": 2,
+                "cancellations": 0,
+                "joint_only_rate": 0.0033333333333333335,
+                "mean_joint_tv": 0.1533561641696657,
+                "mean_contrast": 0.007451590741534778
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 1,
+                "b_flips": 1,
+                "both_flips": 1,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.010470080404814331,
+                "mean_contrast": 0.0002982852493389528
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7793
+        },
+        "body_only": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.85,
+            "macro_f1": 0.8498796686982342
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.85,
+            "macro_f1": 0.8498796686982342
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6593,
+            "reused_rows": 7807,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7793
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "train": 2400,
+      "models": {
+        "full": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.975,
+            "macro_f1": 0.9750078751968799
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.11166666666666666,
+            "macro_f1": 0.11162060157550528
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6594,
+            "reused_rows": 7806,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 36,
+                "b_flips": 45,
+                "both_flips": 125,
+                "joint_only": 105,
+                "cancellations": 0,
+                "joint_only_rate": 0.175,
+                "mean_joint_tv": 0.37725138173340067,
+                "mean_contrast": 0.14854097210336448
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 36,
+                "b_flips": 6,
+                "both_flips": 37,
+                "joint_only": 3,
+                "cancellations": 0,
+                "joint_only_rate": 0.005,
+                "mean_joint_tv": 0.15066283517968215,
+                "mean_contrast": 0.008064044566806684
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 36,
+                "b_flips": 3,
+                "both_flips": 37,
+                "joint_only": 2,
+                "cancellations": 0,
+                "joint_only_rate": 0.0033333333333333335,
+                "mean_joint_tv": 0.14986238636327628,
+                "mean_contrast": 0.006975940733963418
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 45,
+                "b_flips": 6,
+                "both_flips": 45,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.15753283608536128,
+                "mean_contrast": 0.008318459397012517
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 45,
+                "b_flips": 3,
+                "both_flips": 46,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.15701463347716574,
+                "mean_contrast": 0.007112507886304324
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 6,
+                "b_flips": 3,
+                "both_flips": 7,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.012438029149182999,
+                "mean_contrast": 0.00036846233872578967
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7794
+        },
+        "body_only": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.84,
+            "macro_f1": 0.8400576336444839
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.84,
+            "macro_f1": 0.8400576336444839
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6594,
+            "reused_rows": 7806,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7794
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "train": 2400,
+      "models": {
+        "full": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.9816666666666667,
+            "macro_f1": 0.9816663333249998
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.085,
+            "macro_f1": 0.08433237646157217
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6594,
+            "reused_rows": 7806,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 31,
+                "b_flips": 34,
+                "both_flips": 112,
+                "joint_only": 97,
+                "cancellations": 0,
+                "joint_only_rate": 0.16166666666666665,
+                "mean_joint_tv": 0.37919550119466605,
+                "mean_contrast": 0.1523025593664926
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 31,
+                "b_flips": 1,
+                "both_flips": 31,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.14049637716764177,
+                "mean_contrast": 0.007801508225251449
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 31,
+                "b_flips": 2,
+                "both_flips": 31,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.1405270011865632,
+                "mean_contrast": 0.007529281603412157
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 34,
+                "b_flips": 1,
+                "both_flips": 34,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.1445538721397275,
+                "mean_contrast": 0.007723540975781609
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 34,
+                "b_flips": 2,
+                "both_flips": 34,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.14443669029932968,
+                "mean_contrast": 0.0074674533743936304
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 1,
+                "b_flips": 2,
+                "both_flips": 5,
+                "joint_only": 3,
+                "cancellations": 0,
+                "joint_only_rate": 0.005,
+                "mean_joint_tv": 0.011838738879542229,
+                "mean_contrast": 0.00038160161840702586
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7794
+        },
+        "body_only": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.8383333333333334,
+            "macro_f1": 0.8385110375762482
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.8383333333333334,
+            "macro_f1": 0.8385110375762482
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6594,
+            "reused_rows": 7806,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7794
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "train": 2400,
+      "models": {
+        "full": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.9783333333333334,
+            "macro_f1": 0.978305603876548
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.11333333333333333,
+            "macro_f1": 0.11205362850932472
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6595,
+            "reused_rows": 7805,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 29,
+                "b_flips": 28,
+                "both_flips": 113,
+                "joint_only": 105,
+                "cancellations": 0,
+                "joint_only_rate": 0.175,
+                "mean_joint_tv": 0.3755068302416199,
+                "mean_contrast": 0.1528017663634212
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 29,
+                "b_flips": 3,
+                "both_flips": 29,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.14271663588575179,
+                "mean_contrast": 0.00621255427896509
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 29,
+                "b_flips": 2,
+                "both_flips": 30,
+                "joint_only": 1,
+                "cancellations": 0,
+                "joint_only_rate": 0.0016666666666666668,
+                "mean_joint_tv": 0.14289821992449145,
+                "mean_contrast": 0.006453954245347311
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 28,
+                "b_flips": 3,
+                "both_flips": 27,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.13884708510563537,
+                "mean_contrast": 0.005898251822071511
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 28,
+                "b_flips": 2,
+                "both_flips": 27,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.13935306357769042,
+                "mean_contrast": 0.00607290479291827
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 3,
+                "b_flips": 2,
+                "both_flips": 2,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.008846968725686856,
+                "mean_contrast": 0.00023426603580397378
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7795
+        },
+        "body_only": {
+          "original": {
+            "n": 600,
+            "accuracy": 0.8416666666666667,
+            "macro_f1": 0.84207622063774
+          },
+          "rotated": {
+            "n": 600,
+            "accuracy": 0.8416666666666667,
+            "macro_f1": 0.84207622063774
+          },
+          "scan": {
+            "n": 600,
+            "minimum": 10,
+            "output": "probabilities",
+            "calls": 26,
+            "evaluated_rows": 6595,
+            "reused_rows": 7805,
+            "findings": [
+              {
+                "edits": [
+                  "route",
+                  "queue"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "route",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "color"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "queue",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              },
+              {
+                "edits": [
+                  "color",
+                  "batch"
+                ],
+                "eligible": 600,
+                "skipped": {
+                  "unchanged": 0,
+                  "blank": 0,
+                  "order_dependent": 0,
+                  "collision": 0,
+                  "rejected": 0
+                },
+                "status": "measured",
+                "a_flips": 0,
+                "b_flips": 0,
+                "both_flips": 0,
+                "joint_only": 0,
+                "cancellations": 0,
+                "joint_only_rate": 0.0,
+                "mean_joint_tv": 0.0,
+                "mean_contrast": 0.0
+              }
+            ]
+          },
+          "validation_calls": 28,
+          "validation_rows": 7795
+        }
+      }
+    }
+  ],
+  "joint_only_signal_minus_noise_95": [
+    0.14696058784235136,
+    0.1730126920507682
+  ],
+  "sentiment": {
+    "amazon_cells": {
+      "word": {
+        "train": 1999,
+        "original": {
+          "n": 1000,
+          "accuracy": 0.795,
+          "macro_f1": 0.794999794999795
+        },
+        "original_calls": 1,
+        "formatting": {
+          "n": 1000,
+          "minimum": 10,
+          "output": "probabilities",
+          "calls": 1,
+          "evaluated_rows": 76,
+          "reused_rows": 0,
+          "findings": [
+            {
+              "edits": [
+                "lowercase",
+                "punctuation"
+              ],
+              "eligible": 19,
+              "skipped": {
+                "unchanged": 981,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "measured",
+              "a_flips": 0,
+              "b_flips": 0,
+              "both_flips": 0,
+              "joint_only": 0,
+              "cancellations": 0,
+              "joint_only_rate": 0.0,
+              "mean_joint_tv": 0.0,
+              "mean_contrast": 0.0
+            },
+            {
+              "edits": [
+                "lowercase",
+                "whitespace"
+              ],
+              "eligible": 0,
+              "skipped": {
+                "unchanged": 1000,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            },
+            {
+              "edits": [
+                "punctuation",
+                "whitespace"
+              ],
+              "eligible": 0,
+              "skipped": {
+                "unchanged": 1000,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            }
+          ]
+        }
+      },
+      "character": {
+        "train": 1999,
+        "original": {
+          "n": 1000,
+          "accuracy": 0.776,
+          "macro_f1": 0.7759677393544671
+        },
+        "original_calls": 1,
+        "formatting": {
+          "n": 1000,
+          "minimum": 10,
+          "output": "probabilities",
+          "calls": 1,
+          "evaluated_rows": 76,
+          "reused_rows": 0,
+          "findings": [
+            {
+              "edits": [
+                "lowercase",
+                "punctuation"
+              ],
+              "eligible": 19,
+              "skipped": {
+                "unchanged": 981,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "measured",
+              "a_flips": 1,
+              "b_flips": 1,
+              "both_flips": 1,
+              "joint_only": 0,
+              "cancellations": 0,
+              "joint_only_rate": 0.0,
+              "mean_joint_tv": 0.07198943321398693,
+              "mean_contrast": 0.007343750721796763
+            },
+            {
+              "edits": [
+                "lowercase",
+                "whitespace"
+              ],
+              "eligible": 0,
+              "skipped": {
+                "unchanged": 1000,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            },
+            {
+              "edits": [
+                "punctuation",
+                "whitespace"
+              ],
+              "eligible": 0,
+              "skipped": {
+                "unchanged": 1000,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            }
+          ]
+        }
+      }
+    },
+    "imdb": {
+      "word": {
+        "train": 1999,
+        "original": {
+          "n": 1000,
+          "accuracy": 0.709,
+          "macro_f1": 0.7042295178941141
+        },
+        "original_calls": 1,
+        "formatting": {
+          "n": 1000,
+          "minimum": 10,
+          "output": "probabilities",
+          "calls": 16,
+          "evaluated_rows": 3912,
+          "reused_rows": 8,
+          "findings": [
+            {
+              "edits": [
+                "lowercase",
+                "punctuation"
+              ],
+              "eligible": 4,
+              "skipped": {
+                "unchanged": 996,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            },
+            {
+              "edits": [
+                "lowercase",
+                "whitespace"
+              ],
+              "eligible": 980,
+              "skipped": {
+                "unchanged": 20,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "measured",
+              "a_flips": 0,
+              "b_flips": 0,
+              "both_flips": 0,
+              "joint_only": 0,
+              "cancellations": 0,
+              "joint_only_rate": 0.0,
+              "mean_joint_tv": 0.0,
+              "mean_contrast": 0.0
+            },
+            {
+              "edits": [
+                "punctuation",
+                "whitespace"
+              ],
+              "eligible": 4,
+              "skipped": {
+                "unchanged": 996,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            }
+          ]
+        }
+      },
+      "character": {
+        "train": 1999,
+        "original": {
+          "n": 1000,
+          "accuracy": 0.681,
+          "macro_f1": 0.6752555962419233
+        },
+        "original_calls": 1,
+        "formatting": {
+          "n": 1000,
+          "minimum": 10,
+          "output": "probabilities",
+          "calls": 16,
+          "evaluated_rows": 3912,
+          "reused_rows": 8,
+          "findings": [
+            {
+              "edits": [
+                "lowercase",
+                "punctuation"
+              ],
+              "eligible": 4,
+              "skipped": {
+                "unchanged": 996,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            },
+            {
+              "edits": [
+                "lowercase",
+                "whitespace"
+              ],
+              "eligible": 980,
+              "skipped": {
+                "unchanged": 20,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "measured",
+              "a_flips": 40,
+              "b_flips": 6,
+              "both_flips": 38,
+              "joint_only": 0,
+              "cancellations": 0,
+              "joint_only_rate": 0.0,
+              "mean_joint_tv": 0.013204361302371785,
+              "mean_contrast": 6.85581313587806e-05
+            },
+            {
+              "edits": [
+                "punctuation",
+                "whitespace"
+              ],
+              "eligible": 4,
+              "skipped": {
+                "unchanged": 996,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            }
+          ]
+        }
+      }
+    },
+    "yelp": {
+      "word": {
+        "train": 2000,
+        "original": {
+          "n": 1000,
+          "accuracy": 0.77,
+          "macro_f1": 0.7691690084303493
+        },
+        "original_calls": 1,
+        "formatting": {
+          "n": 1000,
+          "minimum": 10,
+          "output": "probabilities",
+          "calls": 1,
+          "evaluated_rows": 108,
+          "reused_rows": 0,
+          "findings": [
+            {
+              "edits": [
+                "lowercase",
+                "punctuation"
+              ],
+              "eligible": 27,
+              "skipped": {
+                "unchanged": 973,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "measured",
+              "a_flips": 0,
+              "b_flips": 0,
+              "both_flips": 0,
+              "joint_only": 0,
+              "cancellations": 0,
+              "joint_only_rate": 0.0,
+              "mean_joint_tv": 0.0,
+              "mean_contrast": 0.0
+            },
+            {
+              "edits": [
+                "lowercase",
+                "whitespace"
+              ],
+              "eligible": 0,
+              "skipped": {
+                "unchanged": 1000,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            },
+            {
+              "edits": [
+                "punctuation",
+                "whitespace"
+              ],
+              "eligible": 0,
+              "skipped": {
+                "unchanged": 1000,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            }
+          ]
+        }
+      },
+      "character": {
+        "train": 2000,
+        "original": {
+          "n": 1000,
+          "accuracy": 0.77,
+          "macro_f1": 0.7692236684205669
+        },
+        "original_calls": 1,
+        "formatting": {
+          "n": 1000,
+          "minimum": 10,
+          "output": "probabilities",
+          "calls": 1,
+          "evaluated_rows": 108,
+          "reused_rows": 0,
+          "findings": [
+            {
+              "edits": [
+                "lowercase",
+                "punctuation"
+              ],
+              "eligible": 27,
+              "skipped": {
+                "unchanged": 973,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "measured",
+              "a_flips": 2,
+              "b_flips": 0,
+              "both_flips": 2,
+              "joint_only": 0,
+              "cancellations": 0,
+              "joint_only_rate": 0.0,
+              "mean_joint_tv": 0.04310786656059739,
+              "mean_contrast": 0.0016031520901978956
+            },
+            {
+              "edits": [
+                "lowercase",
+                "whitespace"
+              ],
+              "eligible": 0,
+              "skipped": {
+                "unchanged": 1000,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            },
+            {
+              "edits": [
+                "punctuation",
+                "whitespace"
+              ],
+              "eligible": 0,
+              "skipped": {
+                "unchanged": 1000,
+                "blank": 0,
+                "order_dependent": 0,
+                "collision": 0,
+                "rejected": 0
+              },
+              "status": "insufficient",
+              "a_flips": null,
+              "b_flips": null,
+              "both_flips": null,
+              "joint_only": null,
+              "cancellations": null,
+              "joint_only_rate": null,
+              "mean_joint_tv": null,
+              "mean_contrast": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "seconds": 4.330454599999939
+}

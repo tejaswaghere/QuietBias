@@ -1,5 +1,7 @@
 # Reproducing QuietBias experiments
 
+See the [text scan study](results/text-scan.md#reproduction) for the held-out YouTube replay and review benchmarks.
+
 Run commands from the repository root. Saved reports live in [results](results/). Local reruns write into the ignored artifacts folder.
 
 ## Run in VS Code

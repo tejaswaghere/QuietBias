@@ -38,6 +38,10 @@ These are methodological references. No external code or datasets selected for i
 | [AdaptiveRAG](https://github.com/Om072005/AdaptiveRAG) MIT | Dense and graph retrieval routing on HotpotQA with pinned reports, cost and failure analysis. Link claims to artifacts. Retrieval scores do not address reliance. |
 | [Orthix](https://github.com/Dhruvvv13/orthix) MIT | Handoff examples illustrate instruction loss. Threshold comparisons expose missed swaps and paraphrase false alarms. Document similar failure cases for edits. |
 
+## Paired text evaluation
+
+[TextFlint](https://arxiv.org/abs/2103.11441) already supports combining transformations and subpopulation testing. [Concurrent robustness evaluation](https://aclanthology.org/2024.emnlp-main.1237/) studies multiple challenge sets and transfer. [Perturbation learnability](https://aclanthology.org/2022.findings-acl.315/) motivates checking whether transformations create detectable patterns of their own. QuietBias focuses here on four aligned decisions, eligible denominators and distinct input cost. The [IMDb whitespace finding](../results/text-scan.md) illustrates why source effects need inspection. No third-party implementation or challenge data was incorporated.
+
 ## Open question
 
 Can prioritization recover reviewed groups missed by single-label flips at equal row and call budgets? Compare random, individual, grouped permutation and exhaustive references on small problems. Include interaction-only signals that evade marginal screening. Require valid edits and independent verification. No novelty or superiority claim.

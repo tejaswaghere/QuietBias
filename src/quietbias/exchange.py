@@ -24,6 +24,10 @@ def _read(path: Path) -> Iterator[dict]:
 
 
 def compare_file(path: Path) -> DecisionChange:
+    return compare_decisions(*read_decisions(path))
+
+
+def read_decisions(path: Path) -> tuple[list, list, list]:
     truth, before, after = [], [], []
     ids = set()
     for i, row in enumerate(_read(path), 1):
@@ -34,7 +38,7 @@ def compare_file(path: Path) -> DecisionChange:
         truth.append(row.get("label"))
         before.append(row.get("before"))
         after.append(row.get("after"))
-    return compare_decisions(truth, before, after)
+    return truth, before, after
 
 
 def read_texts(path: Path) -> list[str]:

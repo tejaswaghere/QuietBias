@@ -1,5 +1,7 @@
 # Reproducing QuietBias experiments
 
+See the [external SMS study](results/india.md#reproduce) for the Indian collection, adaptation budgets and style controls.
+
 See the [SMS follow-up](results/confounding.md#reproduce) for standardization and paired mitigation experiments.
 
 See the [coverage comparison](results/coverage.md#reproduce) for ranking and transfer to SMS.

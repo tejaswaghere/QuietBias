@@ -1,4 +1,6 @@
-# QuietBias status | 2026-12-30
+# QuietBias status | 2026-12-31
+
+[External SMS evaluation](docs/results/india.md) found severe missed-spam regressions for the UCI model on the Indian collection. Pooled training with 100 local examples per fit reached 8.40% mean balanced error in exploratory cross-validation. This collection is now used and should not serve as a new final test for these choices. The [overlap checker](docs/overlap.md) and [per-class comparison](docs/diagnostics.md) work on local logs without model calls. All 178 tests passed locally, both CLI checks ran from the built wheel and all three new studies and the original synthetic baseline reproduced excluding timings.
 
 [Adjustment and paired decision checks](docs/diagnostics.md) are available locally. The [SMS follow-up](docs/results/confounding.md) found that the classifier ignored one cue and showed 14 joint-only decision changes for the other pair on legitimate messages. Error gaps weakened and adjusted intervals included zero. Inference-time word removal introduced 17 new missed spam messages. Training with SMS labels reduced total errors on this sample but still missed 110 of 310 positives. No mitigation was applied to a deployed model. Both studies and the synthetic baseline reproduced excluding timings. All 163 local tests passed. The built wheel ran both new commands.
 

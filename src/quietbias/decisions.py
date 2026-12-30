@@ -45,3 +45,19 @@ def compare_decisions(
     return DecisionChange(
         n, int(old.sum()), int(new.sum()), fixed, broken, (broken - fixed) / n, p
     )
+
+
+def compare_by_class(
+    truth: Sequence[str | int], before: Sequence[str | int], after: Sequence[str | int]
+) -> dict[str | int, DecisionChange]:
+    """Paired errors for each observed true class, including unchanged classes."""
+    compare_decisions(truth, before, after)
+    groups: dict[str | int, list[int]] = {}
+    for i, label in enumerate(truth):
+        groups.setdefault(label, []).append(i)
+    return {
+        label: compare_decisions(
+            [label] * len(ids), [before[i] for i in ids], [after[i] for i in ids]
+        )
+        for label, ids in groups.items()
+    }

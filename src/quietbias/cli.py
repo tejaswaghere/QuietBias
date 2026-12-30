@@ -8,8 +8,9 @@ from pathlib import Path
 
 from quietbias.adjustment import adjust_errors, length_band
 from quietbias.audit import AuditReport, audit, audit_model
+from quietbias.decisions import compare_by_class, compare_decisions
 from quietbias.exchange import (
-    compare_file,
+    read_decisions,
     read_examples,
     read_plan,
     read_texts,
@@ -17,6 +18,7 @@ from quietbias.exchange import (
     write_requests,
     write_review,
 )
+from quietbias.overlap import audit_overlap
 from quietbias.slices import discover_errors
 
 
@@ -168,22 +170,99 @@ def main(argv: list[str] | None = None) -> int:
         type=float,
         help="maximum absolute increase in error rate",
     )
+    compare.add_argument(
+        "--max-class-increase",
+        type=float,
+        help="maximum error rate increase in any observed true class",
+    )
+    compare.add_argument(
+        "--minimum-per-class",
+        type=int,
+        default=1,
+        help="minimum rows for each observed true class",
+    )
+    overlap = sub.add_parser(
+        "overlap", help="check two text JSONL files for overlap before evaluation"
+    )
+    overlap.add_argument("reference", type=Path)
+    overlap.add_argument("evaluation", type=Path)
+    overlap.add_argument("--similarity", type=float, default=0.8)
+    overlap.add_argument("--max-linked", type=float)
+    overlap.add_argument(
+        "--private", type=Path, help="new local JSONL of row numbers and groups"
+    )
     args = parser.parse_args(argv)
+    if args.command == "overlap":
+        if args.max_linked is not None and not 0 <= args.max_linked <= 1:
+            parser.error("--max-linked must be between 0 and 1")
+        try:
+            links = audit_overlap(
+                read_texts(args.reference),
+                read_texts(args.evaluation),
+                threshold=args.similarity,
+            )
+            if args.private:
+                with args.private.open("x", encoding="utf8") as stream:
+                    for i, g in enumerate(links.group_ids):
+                        stream.write(
+                            json.dumps(
+                                {
+                                    "row": i,
+                                    "group": g,
+                                    "linked": links.linked[i],
+                                    "direct": links.reasons[i],
+                                }
+                            )
+                            + "\n"
+                        )
+            print(links.to_json(), end="")
+            return int(
+                args.max_linked is not None
+                and links.linked_rows / links.evaluation_rows > args.max_linked
+            )
+        except (TypeError, ValueError, OSError) as exc:
+            parser.error(str(exc))
     if args.command == "compare":
-        if args.minimum < 1 or any(
-            v is not None and not 0 <= v <= 1
-            for v in (args.max_broken, args.max_error_increase)
+        if (
+            args.minimum < 1
+            or args.minimum_per_class < 1
+            or any(
+                v is not None and not 0 <= v <= 1
+                for v in (
+                    args.max_broken,
+                    args.max_error_increase,
+                    args.max_class_increase,
+                )
+            )
         ):
             parser.error("Use a positive minimum and limits between 0 and 1")
         try:
-            change = compare_file(args.input)
+            decisions = read_decisions(args.input)
+            change = compare_decisions(*decisions)
+            classes = compare_by_class(*decisions)
+            smallest = min(c.n for c in classes.values())
+            worst = max(c.error_change for c in classes.values())
         except (TypeError, ValueError, OSError) as exc:
             parser.error(str(exc))
-        print(json.dumps(asdict(change), indent=2))
-        if change.n < args.minimum:
+        print(
+            json.dumps(
+                {
+                    **asdict(change),
+                    "observed_classes": len(classes),
+                    "smallest_class": smallest,
+                    "worst_class_change": worst,
+                },
+                indent=2,
+            )
+        )
+        if change.n < args.minimum or smallest < args.minimum_per_class:
             return 2
         return int(
-            (args.max_broken is not None and change.broken / change.n > args.max_broken)
+            (args.max_class_increase is not None and worst > args.max_class_increase)
+            or (
+                args.max_broken is not None
+                and change.broken / change.n > args.max_broken
+            )
             or (
                 args.max_error_increase is not None
                 and change.error_change > args.max_error_increase

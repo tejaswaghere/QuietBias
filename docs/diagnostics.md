@@ -51,4 +51,15 @@ result = compare_decisions(["a", "b", "c"], ["b", "b", "b"], ["a", "a", "c"])
 print(result.fixed, result.broken, result.error_change)
 ```
 
+To prevent an aggregate improvement from hiding a regression, add `--max-class-increase 0`. This deliberately fails on the example above because the billing case was newly broken. Use `--minimum-per-class 20` on larger datasets to require at least 20 examples for every observed true class. The check cannot detect a class missing entirely from the ground truth. Verify the expected class set separately.
+
+The JSON summary reports the largest signed change in class error rate, the smallest observed class count and the number of observed classes. No class names are exported. Use Python to inspect each class locally.
+
+```python
+from quietbias import compare_by_class
+
+changes = compare_by_class(["a", "b", "a"], ["b", "b", "a"], ["a", "a", "a"])
+print(changes["b"].error_change)
+```
+
 The Python API requires sequences in identical example order. Both tools run locally without calling a model. The [method note](decisions/007-adjustment.md) explains uncertainty and assumptions.

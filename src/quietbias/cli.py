@@ -12,12 +12,14 @@ from quietbias.decisions import compare_by_class, compare_decisions
 from quietbias.exchange import (
     read_decisions,
     read_examples,
+    read_grouped_decisions,
     read_plan,
     read_texts,
     score_file,
     write_requests,
     write_review,
 )
+from quietbias.groups import compare_groups
 from quietbias.overlap import audit_overlap
 from quietbias.slices import discover_errors
 
@@ -159,6 +161,16 @@ def main(argv: list[str] | None = None) -> int:
         "compare", help="compare aligned classifier decisions from JSONL"
     )
     compare.add_argument("input", type=Path)
+    compare.add_argument(
+        "--by-group",
+        action="store_true",
+        help="also enforce limits within each group and require every observed class",
+    )
+    compare.add_argument(
+        "--private",
+        type=Path,
+        help="with --by-group, save a new JSON report with group and class names",
+    )
     compare.add_argument("--minimum", type=int, default=1)
     compare.add_argument(
         "--max-broken",
@@ -237,6 +249,22 @@ def main(argv: list[str] | None = None) -> int:
         ):
             parser.error("Use a positive minimum and limits between 0 and 1")
         try:
+            if args.by_group:
+                grouped = compare_groups(*read_grouped_decisions(args.input))
+                code = grouped.exit_code(
+                    minimum=args.minimum,
+                    minimum_per_class=args.minimum_per_class,
+                    max_broken=args.max_broken,
+                    max_class_increase=args.max_class_increase,
+                    max_error_increase=args.max_error_increase,
+                )
+                if args.private:
+                    with args.private.open("x", encoding="utf8") as stream:
+                        stream.write(grouped.to_json(include_names=True))
+                print(grouped.to_json(), end="")
+                return code
+            if args.private:
+                parser.error("--private requires --by-group")
             decisions = read_decisions(args.input)
             change = compare_decisions(*decisions)
             classes = compare_by_class(*decisions)

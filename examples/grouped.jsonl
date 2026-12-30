@@ -1,0 +1,5 @@
+{"id":"a","group":"email","label":"urgent","before":"routine","after":"urgent"}
+{"id":"b","group":"email","label":"urgent","before":"routine","after":"urgent"}
+{"id":"c","group":"email","label":"routine","before":"routine","after":"routine"}
+{"id":"d","group":"chat","label":"urgent","before":"urgent","after":"routine"}
+{"id":"e","group":"chat","label":"routine","before":"routine","after":"routine"}

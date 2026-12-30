@@ -1,5 +1,7 @@
 # Reproducing QuietBias experiments
 
+See the [training coverage study](results/group-shift.md#reproducibility-and-scope) for held-out types, matched controls and reweighting.
+
 See the [external SMS study](results/india.md#reproduce) for the Indian collection, adaptation budgets and style controls.
 
 See the [SMS follow-up](results/confounding.md#reproduce) for standardization and paired mitigation experiments.

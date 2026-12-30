@@ -49,6 +49,8 @@ Use [adjust and compare](docs/diagnostics.md) to check how much of an error gap 
 uv run --locked quietbias compare examples/decisions.jsonl --minimum 4 --max-broken 0.25
 ```
 
+For multiple channels or environments, [compare decisions by group](docs/diagnostics.md#check-each-group). In the [training coverage experiment](docs/results/group-shift.md), every link-marked SMS was labeled spam. A group check exposes the missing legitimate examples.
+
 ## Scan text with your own model
 
 Run `uv run --locked python examples/text_scan.py` for an offline three-class ticket router. With your own fitted classifier and documents, start with

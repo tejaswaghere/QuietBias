@@ -63,3 +63,26 @@ print(changes["b"].error_change)
 ```
 
 The Python API requires sequences in identical example order. Both tools run locally without calling a model. The [method note](decisions/007-adjustment.md) explains uncertainty and assumptions.
+
+## Check each group
+
+Add a nonblank string field named group to each aligned row. Choose groups before evaluating a new model. The [example](../examples/grouped.jsonl) fixes two urgent email cases but breaks one urgent chat case. This command exits 1 even though each class improved or stayed level overall.
+
+```sh
+uv run quietbias compare examples/grouped.jsonl --by-group --max-class-increase 0
+```
+
+With --by-group, the minimum, maximum broken fraction and maximum error increase apply globally and within each group. Class limits apply to each observed true class across the log and within each group. Missing classes or too few rows give exit 2 before regression limits are evaluated. A whole group or class missing from the file cannot be inferred, so check the expected inventory separately.
+
+Public output lists groups in first appearance order. Each class_index is assigned by first appearance of a true class across the full log. Missing classes are counted and excluded from rate calculations. Add `--private artifacts/group-report.json` to create a new file with names. Protect small-group counts when sharing reports.
+
+```python
+from quietbias import compare_groups
+
+report = compare_groups(truth, before, after, channels)
+for part in report.groups:
+    print(part.group, part.change.fixed, part.change.broken)
+status = report.exit_code(minimum_per_class=20, max_class_increase=0.02)
+```
+
+The limits in this example are illustrative. Choose them on development data. [Research notes](results/group-shift.md) explain how missing classes affected an SMS evaluation.

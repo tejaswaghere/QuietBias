@@ -28,7 +28,11 @@ def compare_file(path: Path) -> DecisionChange:
 
 
 def read_decisions(path: Path) -> tuple[list, list, list]:
-    truth, before, after = [], [], []
+    return read_grouped_decisions(path)[:3]
+
+
+def read_grouped_decisions(path: Path) -> tuple[list, list, list, list]:
+    truth, before, after, groups = [], [], [], []
     ids = set()
     for i, row in enumerate(_read(path), 1):
         key = row.get("id")
@@ -38,7 +42,8 @@ def read_decisions(path: Path) -> tuple[list, list, list]:
         truth.append(row.get("label"))
         before.append(row.get("before"))
         after.append(row.get("after"))
-    return truth, before, after
+        groups.append(row.get("group"))
+    return truth, before, after, groups
 
 
 def read_texts(path: Path) -> list[str]:

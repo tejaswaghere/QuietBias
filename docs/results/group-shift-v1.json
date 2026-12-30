@@ -1,0 +1,2658 @@
+{
+  "budget": 100,
+  "calls": 851,
+  "rows": 136320,
+  "seconds": 28.048118000000613,
+  "runs": [
+    {
+      "seed": 925,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              101,
+              68
+            ],
+            "outside": [
+              211,
+              207
+            ],
+            "matched": [
+              214,
+              240
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 49,
+              "broken": 17,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                9,
+                65
+              ],
+              "outside": [
+                6,
+                206
+              ],
+              "matched": [
+                6,
+                238
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 26,
+              "broken": 22,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                92,
+                3
+              ],
+              "outside": [
+                205,
+                1
+              ],
+              "matched": [
+                208,
+                2
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              101,
+              68
+            ],
+            "outside": [
+              385,
+              18
+            ],
+            "matched": [
+              411,
+              9
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 37,
+              "broken": 17,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                101,
+                65
+              ],
+              "outside": [
+                385,
+                11
+              ],
+              "matched": [
+                411,
+                5
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 0,
+              "broken": 3,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                3
+              ],
+              "outside": [
+                0,
+                7
+              ],
+              "matched": [
+                0,
+                4
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              101,
+              68
+            ],
+            "outside": [
+              152,
+              214
+            ],
+            "matched": [
+              144,
+              200
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 5,
+              "broken": 5,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                24,
+                4
+              ],
+              "outside": [
+                32,
+                3
+              ],
+              "matched": [
+                32,
+                3
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 18,
+              "broken": 34,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                16,
+                57
+              ],
+              "outside": [
+                15,
+                205
+              ],
+              "matched": [
+                14,
+                190
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 16,
+              "broken": 19,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                57,
+                4
+              ],
+              "outside": [
+                99,
+                3
+              ],
+              "matched": [
+                95,
+                4
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 0,
+              "broken": 3,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                4,
+                3
+              ],
+              "outside": [
+                6,
+                3
+              ],
+              "matched": [
+                3,
+                3
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 926,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              106,
+              48
+            ],
+            "outside": [
+              205,
+              232
+            ],
+            "matched": [
+              210,
+              249
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 35,
+              "broken": 21,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                10,
+                46
+              ],
+              "outside": [
+                8,
+                230
+              ],
+              "matched": [
+                5,
+                247
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 38,
+              "broken": 30,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                96,
+                2
+              ],
+              "outside": [
+                197,
+                2
+              ],
+              "matched": [
+                205,
+                2
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              106,
+              48
+            ],
+            "outside": [
+              382,
+              17
+            ],
+            "matched": [
+              413,
+              10
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 37,
+              "broken": 12,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                106,
+                47
+              ],
+              "outside": [
+                382,
+                12
+              ],
+              "matched": [
+                413,
+                6
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 0,
+              "broken": 1,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                1
+              ],
+              "outside": [
+                0,
+                5
+              ],
+              "matched": [
+                0,
+                4
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              106,
+              48
+            ],
+            "outside": [
+              142,
+              174
+            ],
+            "matched": [
+              128,
+              158
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 8,
+              "broken": 4,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                26,
+                3
+              ],
+              "outside": [
+                30,
+                4
+              ],
+              "matched": [
+                34,
+                4
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 18,
+              "broken": 32,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                19,
+                38
+              ],
+              "outside": [
+                13,
+                165
+              ],
+              "matched": [
+                16,
+                148
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 9,
+              "broken": 29,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                55,
+                4
+              ],
+              "outside": [
+                91,
+                4
+              ],
+              "matched": [
+                72,
+                3
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 4,
+              "broken": 4,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                6,
+                3
+              ],
+              "outside": [
+                8,
+                1
+              ],
+              "matched": [
+                6,
+                3
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 927,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              101,
+              57
+            ],
+            "outside": [
+              204,
+              227
+            ],
+            "matched": [
+              206,
+              243
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 45,
+              "broken": 29,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                8,
+                54
+              ],
+              "outside": [
+                5,
+                226
+              ],
+              "matched": [
+                5,
+                242
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 31,
+              "broken": 29,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                93,
+                3
+              ],
+              "outside": [
+                199,
+                1
+              ],
+              "matched": [
+                201,
+                1
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              101,
+              57
+            ],
+            "outside": [
+              384,
+              13
+            ],
+            "matched": [
+              397,
+              8
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 31,
+              "broken": 21,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                101,
+                56
+              ],
+              "outside": [
+                384,
+                10
+              ],
+              "matched": [
+                397,
+                7
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 1,
+              "broken": 3,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                1
+              ],
+              "outside": [
+                0,
+                3
+              ],
+              "matched": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              101,
+              57
+            ],
+            "outside": [
+              131,
+              185
+            ],
+            "matched": [
+              134,
+              176
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 6,
+              "broken": 10,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                25,
+                4
+              ],
+              "outside": [
+                34,
+                3
+              ],
+              "matched": [
+                30,
+                3
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 19,
+              "broken": 32,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                16,
+                46
+              ],
+              "outside": [
+                15,
+                176
+              ],
+              "matched": [
+                14,
+                164
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 15,
+              "broken": 6,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                57,
+                4
+              ],
+              "outside": [
+                79,
+                2
+              ],
+              "matched": [
+                86,
+                4
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 2,
+              "broken": 0,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                3,
+                3
+              ],
+              "outside": [
+                3,
+                4
+              ],
+              "matched": [
+                4,
+                5
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 928,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              102,
+              53
+            ],
+            "outside": [
+              198,
+              231
+            ],
+            "matched": [
+              216,
+              238
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 33,
+              "broken": 27,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                9,
+                51
+              ],
+              "outside": [
+                6,
+                229
+              ],
+              "matched": [
+                5,
+                236
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 34,
+              "broken": 15,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                93,
+                2
+              ],
+              "outside": [
+                192,
+                2
+              ],
+              "matched": [
+                211,
+                2
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              102,
+              53
+            ],
+            "outside": [
+              394,
+              14
+            ],
+            "matched": [
+              399,
+              10
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 20,
+              "broken": 20,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                102,
+                50
+              ],
+              "outside": [
+                394,
+                12
+              ],
+              "matched": [
+                399,
+                7
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 1,
+              "broken": 0,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                3
+              ],
+              "outside": [
+                0,
+                2
+              ],
+              "matched": [
+                0,
+                3
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              102,
+              53
+            ],
+            "outside": [
+              143,
+              196
+            ],
+            "matched": [
+              136,
+              178
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 4,
+              "broken": 5,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                27,
+                5
+              ],
+              "outside": [
+                31,
+                2
+              ],
+              "matched": [
+                29,
+                3
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 22,
+              "broken": 43,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                18,
+                41
+              ],
+              "outside": [
+                14,
+                190
+              ],
+              "matched": [
+                14,
+                169
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 14,
+              "broken": 18,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                54,
+                4
+              ],
+              "outside": [
+                93,
+                3
+              ],
+              "matched": [
+                89,
+                3
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 3,
+              "broken": 2,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                3,
+                3
+              ],
+              "outside": [
+                5,
+                1
+              ],
+              "matched": [
+                4,
+                3
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 929,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              121,
+              40
+            ],
+            "outside": [
+              184,
+              229
+            ],
+            "matched": [
+              190,
+              228
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 27,
+              "broken": 28,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                12,
+                37
+              ],
+              "outside": [
+                5,
+                227
+              ],
+              "matched": [
+                5,
+                226
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 28,
+              "broken": 22,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                109,
+                3
+              ],
+              "outside": [
+                179,
+                2
+              ],
+              "matched": [
+                185,
+                2
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              121,
+              40
+            ],
+            "outside": [
+              384,
+              13
+            ],
+            "matched": [
+              404,
+              7
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 34,
+              "broken": 20,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                121,
+                38
+              ],
+              "outside": [
+                384,
+                11
+              ],
+              "matched": [
+                404,
+                5
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 0,
+              "broken": 0,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                2
+              ],
+              "outside": [
+                0,
+                2
+              ],
+              "matched": [
+                0,
+                2
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              121,
+              40
+            ],
+            "outside": [
+              143,
+              220
+            ],
+            "matched": [
+              141,
+              215
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 7,
+              "broken": 5,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                34,
+                2
+              ],
+              "outside": [
+                28,
+                4
+              ],
+              "matched": [
+                31,
+                3
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 23,
+              "broken": 29,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                16,
+                31
+              ],
+              "outside": [
+                14,
+                211
+              ],
+              "matched": [
+                14,
+                205
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 12,
+              "broken": 17,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                64,
+                4
+              ],
+              "outside": [
+                94,
+                3
+              ],
+              "matched": [
+                88,
+                4
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 2,
+              "broken": 0,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                7,
+                3
+              ],
+              "outside": [
+                7,
+                2
+              ],
+              "matched": [
+                8,
+                3
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 930,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              48
+            ],
+            "outside": [
+              206,
+              245
+            ],
+            "matched": [
+              206,
+              278
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 49,
+              "broken": 16,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                9,
+                46
+              ],
+              "outside": [
+                5,
+                244
+              ],
+              "matched": [
+                5,
+                277
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 31,
+              "broken": 31,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                98,
+                2
+              ],
+              "outside": [
+                201,
+                1
+              ],
+              "matched": [
+                201,
+                1
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              48
+            ],
+            "outside": [
+              384,
+              15
+            ],
+            "matched": [
+              399,
+              10
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 32,
+              "broken": 20,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                107,
+                46
+              ],
+              "outside": [
+                384,
+                11
+              ],
+              "matched": [
+                399,
+                8
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 0,
+              "broken": 2,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                2
+              ],
+              "outside": [
+                0,
+                4
+              ],
+              "matched": [
+                0,
+                2
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              48
+            ],
+            "outside": [
+              141,
+              181
+            ],
+            "matched": [
+              132,
+              172
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 3,
+              "broken": 3,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                29,
+                3
+              ],
+              "outside": [
+                33,
+                2
+              ],
+              "matched": [
+                32,
+                3
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 29,
+              "broken": 39,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                17,
+                39
+              ],
+              "outside": [
+                13,
+                171
+              ],
+              "matched": [
+                13,
+                161
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 13,
+              "broken": 20,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                54,
+                3
+              ],
+              "outside": [
+                90,
+                3
+              ],
+              "matched": [
+                82,
+                4
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 1,
+              "broken": 2,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                7,
+                3
+              ],
+              "outside": [
+                5,
+                5
+              ],
+              "matched": [
+                5,
+                4
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 931,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              56
+            ],
+            "outside": [
+              196,
+              206
+            ],
+            "matched": [
+              205,
+              227
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 41,
+              "broken": 20,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                11,
+                54
+              ],
+              "outside": [
+                5,
+                204
+              ],
+              "matched": [
+                5,
+                225
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 31,
+              "broken": 22,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                96,
+                2
+              ],
+              "outside": [
+                191,
+                2
+              ],
+              "matched": [
+                200,
+                2
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              56
+            ],
+            "outside": [
+              386,
+              15
+            ],
+            "matched": [
+              403,
+              10
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 32,
+              "broken": 19,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                107,
+                53
+              ],
+              "outside": [
+                386,
+                11
+              ],
+              "matched": [
+                403,
+                7
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 0,
+              "broken": 1,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                3
+              ],
+              "outside": [
+                0,
+                4
+              ],
+              "matched": [
+                0,
+                3
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              56
+            ],
+            "outside": [
+              135,
+              175
+            ],
+            "matched": [
+              124,
+              167
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 5,
+              "broken": 6,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                33,
+                4
+              ],
+              "outside": [
+                30,
+                3
+              ],
+              "matched": [
+                30,
+                2
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 22,
+              "broken": 33,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                18,
+                45
+              ],
+              "outside": [
+                14,
+                165
+              ],
+              "matched": [
+                12,
+                156
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 15,
+              "broken": 20,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                51,
+                4
+              ],
+              "outside": [
+                85,
+                3
+              ],
+              "matched": [
+                79,
+                4
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 1,
+              "broken": 3,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                5,
+                3
+              ],
+              "outside": [
+                6,
+                4
+              ],
+              "matched": [
+                3,
+                5
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 932,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              122,
+              53
+            ],
+            "outside": [
+              207,
+              243
+            ],
+            "matched": [
+              213,
+              245
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 29,
+              "broken": 27,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                12,
+                51
+              ],
+              "outside": [
+                5,
+                241
+              ],
+              "matched": [
+                4,
+                244
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 34,
+              "broken": 28,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                110,
+                2
+              ],
+              "outside": [
+                202,
+                2
+              ],
+              "matched": [
+                209,
+                1
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              122,
+              53
+            ],
+            "outside": [
+              384,
+              14
+            ],
+            "matched": [
+              404,
+              8
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 34,
+              "broken": 21,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                122,
+                49
+              ],
+              "outside": [
+                384,
+                12
+              ],
+              "matched": [
+                404,
+                5
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 1,
+              "broken": 0,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                4
+              ],
+              "outside": [
+                0,
+                2
+              ],
+              "matched": [
+                0,
+                3
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              122,
+              53
+            ],
+            "outside": [
+              144,
+              202
+            ],
+            "matched": [
+              132,
+              194
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 7,
+              "broken": 5,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                35,
+                4
+              ],
+              "outside": [
+                29,
+                3
+              ],
+              "matched": [
+                31,
+                3
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 24,
+              "broken": 31,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                18,
+                43
+              ],
+              "outside": [
+                14,
+                192
+              ],
+              "matched": [
+                14,
+                185
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 11,
+              "broken": 25,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                64,
+                4
+              ],
+              "outside": [
+                96,
+                4
+              ],
+              "matched": [
+                83,
+                3
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 0,
+              "broken": 1,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                5,
+                2
+              ],
+              "outside": [
+                5,
+                3
+              ],
+              "matched": [
+                4,
+                3
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 933,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              53
+            ],
+            "outside": [
+              217,
+              233
+            ],
+            "matched": [
+              215,
+              239
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 28,
+              "broken": 21,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                13,
+                49
+              ],
+              "outside": [
+                5,
+                231
+              ],
+              "matched": [
+                5,
+                238
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 24,
+              "broken": 27,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                94,
+                4
+              ],
+              "outside": [
+                212,
+                2
+              ],
+              "matched": [
+                210,
+                1
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              53
+            ],
+            "outside": [
+              385,
+              15
+            ],
+            "matched": [
+              404,
+              9
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 31,
+              "broken": 17,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                107,
+                51
+              ],
+              "outside": [
+                385,
+                11
+              ],
+              "matched": [
+                404,
+                6
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 0,
+              "broken": 1,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                2
+              ],
+              "outside": [
+                0,
+                4
+              ],
+              "matched": [
+                0,
+                3
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              107,
+              53
+            ],
+            "outside": [
+              133,
+              165
+            ],
+            "matched": [
+              132,
+              123
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 10,
+              "broken": 5,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                29,
+                4
+              ],
+              "outside": [
+                26,
+                3
+              ],
+              "matched": [
+                32,
+                2
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 10,
+              "broken": 49,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                18,
+                42
+              ],
+              "outside": [
+                14,
+                157
+              ],
+              "matched": [
+                15,
+                117
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 12,
+              "broken": 20,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                57,
+                4
+              ],
+              "outside": [
+                88,
+                3
+              ],
+              "matched": [
+                81,
+                2
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 1,
+              "broken": 2,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                3,
+                3
+              ],
+              "outside": [
+                5,
+                2
+              ],
+              "matched": [
+                4,
+                2
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 934,
+      "calls": 85,
+      "rows": 13440,
+      "results": {
+        "digits": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              97,
+              58
+            ],
+            "outside": [
+              200,
+              255
+            ],
+            "matched": [
+              201,
+              266
+            ]
+          },
+          "groups": {
+            "digit": {
+              "counts": [
+                184,
+                574
+              ],
+              "fixed": 26,
+              "broken": 18,
+              "source": [
+                29,
+                137
+              ],
+              "mixed": [
+                8,
+                55
+              ],
+              "outside": [
+                7,
+                254
+              ],
+              "matched": [
+                5,
+                264
+              ]
+            },
+            "no_digit": {
+              "counts": [
+                1109,
+                53
+              ],
+              "fixed": 29,
+              "broken": 25,
+              "source": [
+                176,
+                13
+              ],
+              "mixed": [
+                89,
+                3
+              ],
+              "outside": [
+                193,
+                1
+              ],
+              "matched": [
+                196,
+                2
+              ]
+            }
+          }
+        },
+        "links": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              97,
+              58
+            ],
+            "outside": [
+              388,
+              13
+            ],
+            "matched": [
+              410,
+              10
+            ]
+          },
+          "groups": {
+            "no_link": {
+              "counts": [
+                1293,
+                482
+              ],
+              "fixed": 36,
+              "broken": 18,
+              "source": [
+                205,
+                145
+              ],
+              "mixed": [
+                97,
+                58
+              ],
+              "outside": [
+                388,
+                10
+              ],
+              "matched": [
+                410,
+                6
+              ]
+            },
+            "link": {
+              "counts": [
+                0,
+                145
+              ],
+              "fixed": 1,
+              "broken": 0,
+              "source": [
+                0,
+                5
+              ],
+              "mixed": [
+                0,
+                0
+              ],
+              "outside": [
+                0,
+                3
+              ],
+              "matched": [
+                0,
+                4
+              ]
+            }
+          }
+        },
+        "length": {
+          "total": {
+            "source": [
+              205,
+              150
+            ],
+            "mixed": [
+              97,
+              58
+            ],
+            "outside": [
+              139,
+              200
+            ],
+            "matched": [
+              123,
+              191
+            ]
+          },
+          "groups": {
+            "1": {
+              "counts": [
+                346,
+                32
+              ],
+              "fixed": 4,
+              "broken": 9,
+              "source": [
+                59,
+                10
+              ],
+              "mixed": [
+                20,
+                5
+              ],
+              "outside": [
+                30,
+                2
+              ],
+              "matched": [
+                23,
+                4
+              ]
+            },
+            "2": {
+              "counts": [
+                133,
+                512
+              ],
+              "fixed": 24,
+              "broken": 34,
+              "source": [
+                25,
+                130
+              ],
+              "mixed": [
+                16,
+                47
+              ],
+              "outside": [
+                13,
+                191
+              ],
+              "matched": [
+                14,
+                180
+              ]
+            },
+            "0": {
+              "counts": [
+                728,
+                5
+              ],
+              "fixed": 11,
+              "broken": 19,
+              "source": [
+                101,
+                4
+              ],
+              "mixed": [
+                56,
+                4
+              ],
+              "outside": [
+                91,
+                3
+              ],
+              "matched": [
+                83,
+                3
+              ]
+            },
+            "3": {
+              "counts": [
+                86,
+                78
+              ],
+              "fixed": 0,
+              "broken": 2,
+              "source": [
+                20,
+                6
+              ],
+              "mixed": [
+                5,
+                2
+              ],
+              "outside": [
+                5,
+                4
+              ],
+              "matched": [
+                3,
+                4
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

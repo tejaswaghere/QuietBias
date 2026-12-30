@@ -3,6 +3,7 @@
 from quietbias.adjustment import AdjustedGap, adjust_errors, length_band
 from quietbias.audit import AuditReport, audit, audit_model
 from quietbias.decisions import DecisionChange, compare_by_class, compare_decisions
+from quietbias.groups import GroupReport, compare_groups
 from quietbias.overlap import OverlapReport, audit_overlap
 from quietbias.ranking import PairScore, Ranking, rank_pairs
 from quietbias.slices import Example, SliceReport, discover_errors
@@ -22,6 +23,7 @@ __all__ = [
     "Case",
     "DecisionChange",
     "Example",
+    "GroupReport",
     "OverlapReport",
     "PairScore",
     "Ranking",
@@ -35,6 +37,7 @@ __all__ = [
     "audit_overlap",
     "compare_by_class",
     "compare_decisions",
+    "compare_groups",
     "discover_errors",
     "formatting_edits",
     "length_band",

@@ -25,4 +25,5 @@ jobs:
       - run: uv run --locked python examples/text_scan.py
       - run: uv run --locked quietbias compare examples/decisions.jsonl --minimum 4 --max-broken 0.25
       - run: uv run --locked quietbias overlap examples/reference.jsonl examples/evaluation.jsonl --max-linked 0.5
+      - run: uv run --locked quietbias compare examples/grouped.jsonl --by-group --max-error-increase 0.5
       - run: uv build --wheel

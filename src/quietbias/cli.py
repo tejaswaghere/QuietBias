@@ -22,6 +22,7 @@ from quietbias.exchange import (
 from quietbias.groups import compare_groups
 from quietbias.overlap import audit_overlap
 from quietbias.slices import discover_errors
+from quietbias.totals import audit_totals, read_totals
 
 
 def demo(threshold: float = 0.5) -> AuditReport:
@@ -203,7 +204,28 @@ def main(argv: list[str] | None = None) -> int:
     overlap.add_argument(
         "--private", type=Path, help="new local JSONL of row numbers and groups"
     )
+    totals = sub.add_parser(
+        "totals",
+        help="check whether integer features reconstruct a target on two CSV splits",
+    )
+    totals.add_argument("discovery", type=Path)
+    totals.add_argument("verification", type=Path)
+    totals.add_argument("--target", required=True)
+    totals.add_argument("--minimum", type=int, default=30)
+    totals.add_argument("--fail-on-match", action="store_true")
     args = parser.parse_args(argv)
+    if args.command == "totals":
+        try:
+            result = audit_totals(
+                read_totals(args.discovery),
+                read_totals(args.verification),
+                target=args.target,
+                min_rows=args.minimum,
+            )
+            print(result.to_json(), end="")
+            return int(args.fail_on_match and bool(result.confirmed))
+        except (csv.Error, ValueError, TypeError, OSError) as exc:
+            parser.error(str(exc))
     if args.command == "overlap":
         if args.max_linked is not None and not 0 <= args.max_linked <= 1:
             parser.error("--max-linked must be between 0 and 1")

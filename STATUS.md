@@ -1,5 +1,7 @@
 # QuietBias status | 2026-12-31
 
+[Integer target checks](docs/totals.md) now verify exact arithmetic on separate tables. In the [bike study](docs/results/bike.md) an unavailable count pair reproduced the target and produced 806 joint-only flips under median replacement on 2012 hours. The archived results reproduced excluding timings.
+
 [Grouped comparisons](docs/diagnostics.md#check-each-group) now enforce per-group and per-class limits on the same decisions. The [coverage stress test](docs/results/group-shift.md) reproduced the 100-label baseline, found substantial sensitivity to class mix and showed where reweighting fails. Both artifacts reproduced excluding timings.
 
 [External SMS evaluation](docs/results/india.md) found severe missed-spam regressions for the UCI model on the Indian collection. Pooled training with 100 local examples per fit reached 8.40% mean balanced error in exploratory cross-validation. This collection is now used and should not serve as a new final test for these choices. The [overlap checker](docs/overlap.md) and [per-class comparison](docs/diagnostics.md) work on local logs without model calls. All 178 tests passed locally, both CLI checks ran from the built wheel and all three new studies and the original synthetic baseline reproduced excluding timings.

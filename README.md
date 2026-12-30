@@ -33,6 +33,14 @@ uv run --locked quietbias demo
 
 The demo trains one CPU-only logistic classifier locally. It uses seed 0 and reproduces **52 joint-only flips out of 200 examples** from the [recorded experiment](docs/results/initial.json). No external dataset, GPU or API key is needed.
 
+## Check whether inputs reveal the answer
+
+In the [hourly rental study](docs/results/bike.md), two columns summed to the target. A classifier with those columns scored 99.26% on the next calendar year. Replacing the unavailable values with training medians reduced accuracy to 51.42%. Check for [exact copies, sums and differences](docs/totals.md) without fitting a model.
+
+```sh
+uv run --locked quietbias totals examples/counts-dev.csv examples/counts-check.csv --target orders --minimum 4
+```
+
 ## Check for overlap before evaluation
 
 Run `uv run --locked quietbias overlap examples/reference.jsonl examples/evaluation.jsonl` to find repeated messages and templates without model access. See the [overlap guide](docs/overlap.md) and the [Indian SMS transfer study](docs/results/india.md). One model that worked well on UCI messages missed 621 of 627 spam messages on this sample.

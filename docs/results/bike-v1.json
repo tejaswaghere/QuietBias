@@ -1,0 +1,125 @@
+{
+  "screen": {
+    "discovery_rows": 1460,
+    "verification_rows": 1460,
+    "eligible_columns": 10,
+    "ignored_constants": 1,
+    "confirmed": 1,
+    "candidates": [
+      {
+        "operation": "sum",
+        "columns": [
+          "casual",
+          "registered"
+        ],
+        "verified_rows": 1460
+      }
+    ]
+  },
+  "splits": [
+    5725,
+    1460,
+    1460,
+    8734
+  ],
+  "positives": 4243,
+  "medians": [
+    15.0,
+    83.0
+  ],
+  "models": {
+    "calendar": {
+      "errors": 2697,
+      "fixed": 0,
+      "broken": 0,
+      "accuracy": 0.6912067781085414,
+      "balanced_error": 0.31632739383498976,
+      "error_change": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "casual": {
+      "errors": 1422,
+      "fixed": 1444,
+      "broken": 169,
+      "accuracy": 0.8371880009159606,
+      "balanced_error": 0.16723823953980707,
+      "error_change": -0.1459812228074193,
+      "interval_95": [
+        -0.17330984908358735,
+        -0.11900452459513337
+      ]
+    },
+    "registered": {
+      "errors": 309,
+      "fixed": 2569,
+      "broken": 181,
+      "accuracy": 0.9646210212960843,
+      "balanced_error": 0.035124455840741114,
+      "error_change": -0.2734142431875429,
+      "interval_95": [
+        -0.3005333297912644,
+        -0.24693555965933198
+      ]
+    },
+    "both": {
+      "errors": 65,
+      "fixed": 2639,
+      "broken": 7,
+      "accuracy": 0.9925578200137394,
+      "balanced_error": 0.007627137901119756,
+      "error_change": -0.30135104190519807,
+      "interval_95": [
+        -0.327764736421522,
+        -0.2759692263382391
+      ]
+    },
+    "missing_a": {
+      "errors": 666,
+      "fixed": 2144,
+      "broken": 113,
+      "accuracy": 0.9237462789100068,
+      "balanced_error": 0.07842363964317983,
+      "error_change": -0.23253950080146554,
+      "interval_95": [
+        -0.2602683744474656,
+        -0.20418721888373725
+      ]
+    },
+    "missing_b": {
+      "errors": 3412,
+      "fixed": 578,
+      "broken": 1293,
+      "accuracy": 0.6093427982596749,
+      "balanced_error": 0.4020740042422814,
+      "error_change": 0.0818639798488665,
+      "interval_95": [
+        0.05146766676637941,
+        0.11264537876154367
+      ]
+    },
+    "missing_both": {
+      "errors": 4243,
+      "fixed": 229,
+      "broken": 1775,
+      "accuracy": 0.5141973895122509,
+      "balanced_error": 0.5,
+      "error_change": 0.17700938859629037,
+      "interval_95": [
+        0.136753750527586,
+        0.21698091017133786
+      ]
+    }
+  },
+  "flips": [
+    637,
+    3357,
+    4188
+  ],
+  "joint_only": 806,
+  "calls": 7,
+  "rows": 61138,
+  "seconds": 0.33675550000043586
+}

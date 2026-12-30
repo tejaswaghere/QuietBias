@@ -1,5 +1,7 @@
 # Reproducing QuietBias experiments
 
+See the [hourly bike study](results/bike.md#reproduce) for the integer target check and chronological test.
+
 See the [training coverage study](results/group-shift.md#reproducibility-and-scope) for held-out types, matched controls and reweighting.
 
 See the [external SMS study](results/india.md#reproduce) for the Indian collection, adaptation budgets and style controls.

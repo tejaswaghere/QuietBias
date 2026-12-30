@@ -10,6 +10,8 @@ Munoz, M. and Islam, M. (2025). [A Balanced Dataset for Spam and Smishing Detect
 
 JuniorAlive (2024), [Indian Telecom SMS collection](https://github.com/junioralive/india-spam-sms-classification/tree/09137cc677a7d8d24caef0817de41f55a6b3ed44). The author explicitly applies the [MIT license](https://github.com/junioralive/india-spam-sms-classification/blob/09137cc677a7d8d24caef0817de41f55a6b3ed44/LICENSE) to the dataset. The [Kaggle description](https://www.kaggle.com/datasets/junioralive/india-spam-sms-classification) reports anonymized, manually labeled messages collected in India. Individual provenance, sampling and labeling consistency cannot be independently verified. Retrieved the GitHub CSV only, pinned by revision and digest in the [study](../results/india.md) and driver. Local processing includes grouping near duplicates, overlap exclusions, text edits, reweighting and cross-validation. Only aggregate results are shared.
 
+Fanaee-T, H. (2013). [Bike Sharing](https://doi.org/10.24432/C5W894), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use hour.csv from the original ZIP, verified by digest. Local changes include chronological splits, a thresholded demand label and same-hour count replacement. [Aggregate analysis](../results/bike.md).
+
 ## Human validity review
 
 Run `python -m benchmarks.review` in the environment, then open artifacts/punctuation-review.json locally. Keep the file private. Do not follow links or contact numbers in messages. Each proposed edit collapses one repeated run of question marks or exclamation marks. The sample excludes all five SMS test sets and filters some contact patterns, without guaranteeing anonymity. Its 20 cases are a pilot for this narrow edit.

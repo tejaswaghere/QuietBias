@@ -16,6 +16,7 @@ from quietbias.text import (
     plan_text,
     scan_text,
 )
+from quietbias.totals import TotalsReport, audit_totals
 
 __all__ = [
     "AdjustedGap",
@@ -31,10 +32,12 @@ __all__ = [
     "TextFinding",
     "TextPlan",
     "TextReport",
+    "TotalsReport",
     "adjust_errors",
     "audit",
     "audit_model",
     "audit_overlap",
+    "audit_totals",
     "compare_by_class",
     "compare_decisions",
     "compare_groups",

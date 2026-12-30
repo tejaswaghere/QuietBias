@@ -9,10 +9,10 @@
 | 3 · Text edits | Budgeted paired text scanner implemented, punctuation pilot reviewed | Preserve provenance, reject invalid edits and estimate validity using matched controls and sampled human review. |
 | 4 · Search | Shuffle stability and numeric pair ranking complete, external evaluation pending | Compare random, exhaustive and adaptive recovery at equal budgets. Measure precision, recall, false discoveries, time and peak memory. |
 | 5 · Real evaluation | SMS, YouTube and cross-domain sentiment pilots complete, ISOT optional | Verify licenses, start with 20 Newsgroups, then ISOT and reviews. Compare traditional and transformer models on held-out shifts and groups. |
-| 6 · Verification and mitigation | Paired replication and two preprocessing pilots | Paired uncertainty, independent replication, ablations and before/after transfer results including failures. |
+| 6 · Verification and mitigation | Confounding checks, paired decision changes and mitigation stress tests | Paired uncertainty, independent replication, ablations and before/after transfer results including failures. |
 | 7 · Developer tools | Error discovery from labeled logs, multiclass text scan, private review, JSONL exchange, paired API, CSV CLI, reports, pytest export and baseline comparison | Reviewed findings produce repeatable pytest checks, version comparisons, reports and documented CLI exit codes. |
 | 8 · Release preparation | QuietBias selected, release pending | Audited licenses, GitHub and PyPI name checks, reproducible demo, complete documentation and explicit release approval. |
 
-Compared gap, support and unlabeled reference coverage on a fixed feature pool, including a cross-channel test and label diagnostics. Next, test length and topic confounding on independent sources before interpreting the two SMS leads. Keep ranking choices separate from final verification.
+Compared gap, support and unlabeled reference coverage on a fixed feature pool, including a cross-channel test and label diagnostics. Checked length and topic proxies on separate SMS blocks. Obtain an independently collected, licensed natural corpus for external verification before recommending any intervention. Keep ranking choices separate from final verification.
 
 Consider multimodal work only after text evaluation matures.

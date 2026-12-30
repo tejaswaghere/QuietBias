@@ -1,4 +1,6 @@
-# QuietBias status | 2026-12-29
+# QuietBias status | 2026-12-30
+
+[Adjustment and paired decision checks](docs/diagnostics.md) are available locally. The [SMS follow-up](docs/results/confounding.md) found that the classifier ignored one cue and showed 14 joint-only decision changes for the other pair on legitimate messages. Error gaps weakened and adjusted intervals included zero. Inference-time word removal introduced 17 new missed spam messages. Training with SMS labels reduced total errors on this sample but still missed 110 of 310 positives. No mitigation was applied to a deployed model. Both studies and the synthetic baseline reproduced excluding timings. All 163 local tests passed. The built wheel ran both new commands.
 
 [Coverage ranking and label diagnostics](docs/results/coverage.md) are available locally. Support ranking made 36/40 earlier pairs testable versus 14/40 for gap. On SMS, support and coverage made 19/25 and 20/25 pairs testable. Two distinct leads failed correction across runs. All 140 tests passed locally and both new studies reproduced excluding timings. A misleading reference lost every planted target. The default remains gap.
 

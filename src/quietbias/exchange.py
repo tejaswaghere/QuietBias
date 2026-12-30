@@ -6,6 +6,7 @@ from dataclasses import asdict
 from hashlib import sha256
 from pathlib import Path
 
+from quietbias.decisions import DecisionChange, compare_decisions
 from quietbias.slices import Example
 from quietbias.text import TextPlan, TextReport, plan_text
 
@@ -20,6 +21,20 @@ def _read(path: Path) -> Iterator[dict]:
             if not isinstance(record, dict):
                 raise TypeError(f"Expected an object on line {i}")
             yield record
+
+
+def compare_file(path: Path) -> DecisionChange:
+    truth, before, after = [], [], []
+    ids = set()
+    for i, row in enumerate(_read(path), 1):
+        key = row.get("id")
+        if not isinstance(key, str) or not key.strip() or key in ids:
+            raise ValueError(f"Require a unique nonblank string id on line {i}")
+        ids.add(key)
+        truth.append(row.get("label"))
+        before.append(row.get("before"))
+        after.append(row.get("after"))
+    return compare_decisions(truth, before, after)
 
 
 def read_texts(path: Path) -> list[str]:

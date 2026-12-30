@@ -1,0 +1,4 @@
+{"id":"ticket1","label":"support","before":"billing","after":"support"}
+{"id":"ticket2","label":"billing","before":"billing","after":"sales"}
+{"id":"ticket3","label":"sales","before":"billing","after":"sales"}
+{"id":"ticket4","label":"support","before":"sales","after":"billing"}

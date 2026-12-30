@@ -23,4 +23,5 @@ jobs:
       - run: uv run --locked python examples/live.py
       - run: uv run --locked python examples/rank.py
       - run: uv run --locked python examples/text_scan.py
+      - run: uv run --locked quietbias compare examples/decisions.jsonl --minimum 4 --max-broken 0.25
       - run: uv build --wheel

@@ -37,6 +37,14 @@ The demo trains one CPU-only logistic classifier locally. It uses seed 0 and rep
 
 Have labeled predictions but no suspected cue? Run `uv run --locked python examples/discover.py`. The [discovery guide](docs/discover.md) shows how to search one log for high-error groups and verify them on another without model access. The [cross-source study](docs/results/slices.md) documents how often findings failed to transfer. When too few examples remain on another source, see the [ranking comparison](docs/results/coverage.md) for support and unlabeled coverage options.
 
+## Check a finding and compare fixes
+
+Use [adjust and compare](docs/diagnostics.md) to check how much of an error gap remains after accounting for class mix and length, then count new mistakes separately from fixes. The [SMS study](docs/results/confounding.md) found that deleting two words fixed 103 mistakes while introducing 17 missed spam messages.
+
+```sh
+uv run --locked quietbias compare examples/decisions.jsonl --minimum 4 --max-broken 0.25
+```
+
 ## Scan text with your own model
 
 Run `uv run --locked python examples/text_scan.py` for an offline three-class ticket router. With your own fitted classifier and documents, start with

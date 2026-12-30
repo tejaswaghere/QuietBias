@@ -1,5 +1,7 @@
 # Reproducing QuietBias experiments
 
+See the [SMS follow-up](results/confounding.md#reproduce) for standardization and paired mitigation experiments.
+
 See the [coverage comparison](results/coverage.md#reproduce) for ranking and transfer to SMS.
 
 See the [error discovery study](results/slices.md#reproduce) for independent log verification.

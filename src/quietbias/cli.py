@@ -2,10 +2,14 @@
 
 import argparse
 import csv
+import json
+from dataclasses import asdict
 from pathlib import Path
 
+from quietbias.adjustment import adjust_errors, length_band
 from quietbias.audit import AuditReport, audit, audit_model
 from quietbias.exchange import (
+    compare_file,
     read_examples,
     read_plan,
     read_texts,
@@ -134,7 +138,74 @@ def main(argv: list[str] | None = None) -> int:
     slices.add_argument(
         "--private", type=Path, help="new local JSON with potentially sensitive words"
     )
+    adjust = sub.add_parser(
+        "adjust",
+        help="compare a fixed cue group at a shared label or length distribution",
+    )
+    adjust.add_argument("input", type=Path)
+    adjust.add_argument(
+        "--cue",
+        action="append",
+        required=True,
+        help="a discovered feature name, repeat for a pair",
+    )
+    adjust.add_argument(
+        "--by", choices=("label", "length", "label-length"), default="label-length"
+    )
+    adjust.add_argument("--minimum", type=int, default=5)
+    compare = sub.add_parser(
+        "compare", help="compare aligned classifier decisions from JSONL"
+    )
+    compare.add_argument("input", type=Path)
+    compare.add_argument("--minimum", type=int, default=1)
+    compare.add_argument(
+        "--max-broken",
+        type=float,
+        help="maximum fraction of all rows newly misclassified",
+    )
+    compare.add_argument(
+        "--max-error-increase",
+        type=float,
+        help="maximum absolute increase in error rate",
+    )
     args = parser.parse_args(argv)
+    if args.command == "compare":
+        if args.minimum < 1 or any(
+            v is not None and not 0 <= v <= 1
+            for v in (args.max_broken, args.max_error_increase)
+        ):
+            parser.error("Use a positive minimum and limits between 0 and 1")
+        try:
+            change = compare_file(args.input)
+        except (TypeError, ValueError, OSError) as exc:
+            parser.error(str(exc))
+        print(json.dumps(asdict(change), indent=2))
+        if change.n < args.minimum:
+            return 2
+        return int(
+            (args.max_broken is not None and change.broken / change.n > args.max_broken)
+            or (
+                args.max_error_increase is not None
+                and change.error_change > args.max_error_increase
+            )
+        )
+    if args.command == "adjust":
+        group = {
+            "label": lambda r: r.label,
+            "length": length_band,
+            "label-length": lambda r: (r.label, length_band(r)),
+        }[args.by]
+        try:
+            comparison = adjust_errors(
+                read_examples(args.input),
+                tuple(args.cue),
+                group_by=group,
+                min_support=args.minimum,
+            )
+            print(comparison.to_json(), end="")
+            return 0 if comparison.retained_rows else 2
+        except (TypeError, ValueError, OSError) as exc:
+            parser.error(str(exc))
     if args.command == "discover":
         try:
             report = discover_errors(

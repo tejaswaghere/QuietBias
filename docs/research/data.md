@@ -6,6 +6,8 @@ Almeida, T. and Hidalgo, J. (2011). [SMS Spam Collection](https://doi.org/10.244
 
 Kotzias, D. (2015). [Sentiment Labelled Sentences](https://doi.org/10.24432/C57604). UCI Machine Learning Repository. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See Kotzias et al., *From Group to Individual Labels using Deep Features*, KDD 2015. Local changes include grouping normalized sentences, deriving source labels, adding synthetic routing fields and testing formatting edits. Only aggregate results are distributed. The archive digest is pinned in benchmarks/reviews.py. [Study](../results/text-scan.md).
 
+Munoz, M. and Islam, M. (2025). [A Balanced Dataset for Spam and Smishing Detection using Large Language Models (LLMs)](https://doi.org/10.17632/vmg875v4xs.1), Mendeley Data, V1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Retrieved the CSV only. Local adaptations remove duplicates, conflicting labels and overlaps with earlier corpora, merge spam and smishing for binary evaluation and probe word suppression. The [source described by the creators](https://data.mendeley.com/datasets/f45bkkt8pr/1) links to the UCI SMS collection. Treat this as a generated stress test. The published CSV digest is pinned in benchmarks/mitigation.py. No message bodies or trained models are distributed.
+
 ## Human validity review
 
 Run `python -m benchmarks.review` in the environment, then open artifacts/punctuation-review.json locally. Keep the file private. Do not follow links or contact numbers in messages. Each proposed edit collapses one repeated run of question marks or exclamation marks. The sample excludes all five SMS test sets and filters some contact patterns, without guaranteeing anonymity. Its 20 cases are a pilot for this narrow edit.

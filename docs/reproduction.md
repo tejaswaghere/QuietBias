@@ -1,5 +1,9 @@
 # Reproducing QuietBias experiments
 
+See the [wine transfer experiment](results/wine.md#reproduction) for numeric pair rankings across populations.
+
+See the [row-budget experiment](results/budget.md#reproduce) for staged discovery and the rare-signal control.
+
 See the [hourly bike study](results/bike.md#reproduce) for the integer target check and chronological test.
 
 See the [training coverage study](results/group-shift.md#reproducibility-and-scope) for held-out types, matched controls and reweighting.

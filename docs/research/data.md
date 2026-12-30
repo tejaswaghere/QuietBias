@@ -12,6 +12,8 @@ JuniorAlive (2024), [Indian Telecom SMS collection](https://github.com/juniorali
 
 Fanaee-T, H. (2013). [Bike Sharing](https://doi.org/10.24432/C5W894), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use hour.csv from the original ZIP, verified by digest. Local changes include chronological splits, a thresholded demand label and same-hour count replacement. [Aggregate analysis](../results/bike.md).
 
+Cortez, P., Cerdeira, A., Almeida, F., Matos, T. and Reis, J. (2009). [Wine Quality](https://doi.org/10.24432/C56S3T), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Local processing excludes repeated physicochemical vectors across the combined tables, thresholds the sensory score and shuffles columns. Only aggregate rankings, counts and statistics are shared. [Study](../results/wine.md).
+
 ## Human validity review
 
 Run `python -m benchmarks.review` in the environment, then open artifacts/punctuation-review.json locally. Keep the file private. Do not follow links or contact numbers in messages. Each proposed edit collapses one repeated run of question marks or exclamation marks. The sample excludes all five SMS test sets and filters some contact patterns, without guaranteeing anonymity. Its 20 cases are a pilot for this narrow edit.

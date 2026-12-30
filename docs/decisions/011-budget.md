@@ -1,0 +1,9 @@
+# 011 · Allocate prediction rows across numeric pairs
+
+The [stability study](../results/stability.md) showed that close rankings can swap even when little contrast is lost. Earlier single-feature screens can also miss a pair if neither individual edit moves the prediction. Try every pair on fewer examples first and spend the remainder on a shortlist. This borrows the resource-allocation idea from [Jamieson and Talwalkar](https://proceedings.mlr.press/v51/jamieson16.html). It is a simple two-stage heuristic. We claim no new optimality bound.
+
+Use the absolute four-condition contrast on class-1 probability. One donor permutation per run is shared by all columns and both stages. A separate random row order determines recipients. This ensures that single and joint edits for an observation use the same donor and that stage two adds new recipients. Reuse singles within each stage. Batch across conditions and charge every submitted prediction row, including unchanged inputs. The design targets row-limited inference. It can require more calls than uniform scoring.
+
+Keep the number of finalists fixed before discovery. Use roughly half of a constrained row budget to measure every pair. Reuse all initial observations for surviving pairs. Do not report this selected mean as independent evidence. Verify on fresh rows and shuffles. A hard cutoff can eliminate a rare interaction permanently. The [benchmark](../results/budget.md) includes that failure.
+
+The algorithm still enumerates all pairs. Memory for initial scores is bounded by the allowed prediction rows plus pair metadata, with the matrix of model inputs built per batch. Time remains quadratic in column count for a fixed number of initial observations. Apply domain constraints before screening. Permuting dependent columns can generate impossible combinations. Threshold effects and probability transformations can create contrast even when the raw score is additive.

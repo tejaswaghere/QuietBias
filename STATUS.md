@@ -1,5 +1,9 @@
 # QuietBias status | 2026-12-31
 
+[Wine transfer](docs/results/wine.md) checked numeric pair rankings on separate samples. After holding both sulfur columns fixed, staged recall was 88.75% on the same type and 32.50% on the opposite type. The validation callback blocks invalid batches. Both runs are exploratory.
+
+[Budgeted numeric screening](docs/budget.md) now measures all pairs on a subset before refining survivors. In the [fresh-seed experiment](docs/results/budget.md), staged forest recall was 80% versus 77.5% for uniform at comparable row cost. The difference was uncertain and staging missed more rare effects. Both reports reproduced excluding timings.
+
 [Integer target checks](docs/totals.md) now verify exact arithmetic on separate tables. In the [bike study](docs/results/bike.md) an unavailable count pair reproduced the target and produced 806 joint-only flips under median replacement on 2012 hours. The archived results reproduced excluding timings.
 
 [Grouped comparisons](docs/diagnostics.md#check-each-group) now enforce per-group and per-class limits on the same decisions. The [coverage stress test](docs/results/group-shift.md) reproduced the 100-label baseline, found substantial sensitivity to class mix and showed where reweighting fails. Both artifacts reproduced excluding timings.

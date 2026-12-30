@@ -1,0 +1,5291 @@
+{
+  "red_logistic": [
+    {
+      "seed": 1200,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.12752366748361812
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.1121560376338332
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8482517837768122
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8482517837768122
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8482517837768122
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7109375,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.7057291666666666,
+          "best": [
+            [
+              6,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        63,
+        63,
+        0
+      ]
+    },
+    {
+      "seed": 1201,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.05610385179738502
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.06329308607304795
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.9031453337177323
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.9031453337177323
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.9031453337177323
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7604166666666666,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6953125,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        54,
+        55,
+        0
+      ]
+    },
+    {
+      "seed": 1202,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.46969422293296037
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.49245773056454833
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.442659334855074
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.442659334855074
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.442659334855074
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7630208333333334,
+          "best": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.7369791666666666,
+          "best": [
+            [
+              3,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        60,
+        55,
+        0
+      ]
+    },
+    {
+      "seed": 1203,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.1283374048764718
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.06255481488754308
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6322785327152651
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6322785327152651
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6322785327152651
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7213541666666666,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6640625,
+          "best": [
+            [
+              3,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        50,
+        66,
+        0
+      ]
+    },
+    {
+      "seed": 1204,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              4
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.09945750832413107
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.15005179264429683
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6290404753753878
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6290404753753878
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6290404753753878
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7265625,
+          "best": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6614583333333334,
+          "best": [
+            [
+              3,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        57,
+        59,
+        0
+      ]
+    },
+    {
+      "seed": 1205,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              5,
+              9
+            ],
+            [
+              0,
+              7
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.13711371788210924
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.14363676956198487
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7289726410179238
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7289726410179238
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7289726410179238
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.75,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.7369791666666666,
+          "best": [
+            [
+              6,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        58,
+        57,
+        0
+      ]
+    },
+    {
+      "seed": 1206,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              4,
+              9
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.1622288921135399
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.08082979534313625
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9529035766893272
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8035458658516412
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5614434148231545
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5614434148231545
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7291666666666666,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6588541666666666,
+          "best": [
+            [
+              6,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        52,
+        59,
+        0
+      ]
+    },
+    {
+      "seed": 1207,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.2804920052782516
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.4409900182573047
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9578683971120546
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.6796978048981974
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9922526509480115
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.9697433579616435
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.6906414325075099
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.71875,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6666666666666666,
+          "best": [
+            [
+              6,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        54,
+        49,
+        0
+      ]
+    },
+    {
+      "seed": 1208,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.05949636731953432
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.07700866741611354
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              6,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9909496776630636
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8341492819258391
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              6,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8616597806105106
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              6,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8616597806105106
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.6927083333333334,
+          "best": [
+            [
+              6,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6302083333333334,
+          "best": [
+            [
+              6,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        53,
+        47,
+        0
+      ]
+    },
+    {
+      "seed": 1209,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.0926546069095082
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.07236213131628996
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              6,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9996013684230517
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8693109594650911
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              6,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9996013684230517
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8693109594650911
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              6,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9996013684230517
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8693109594650911
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7161458333333334,
+          "best": [
+            [
+              6,
+              10
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.5598958333333334,
+          "best": [
+            [
+              6,
+              10
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        56,
+        57,
+        0
+      ]
+    }
+  ],
+  "red_forest": [
+    {
+      "seed": 1200,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.34550718966664734
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.23495144403073978
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.7730023349212264
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.7730023349212264
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.7730023349212264
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7239583333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.703125,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        63,
+        63,
+        0
+      ]
+    },
+    {
+      "seed": 1201,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.5440770572711525
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.09775633896948736
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.984928227321261
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5681878695171405
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9662965604869038
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.36775845893545367
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.984928227321261
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5681878695171405
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7552083333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6796875,
+          "best": [
+            [
+              5,
+              10
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        54,
+        55,
+        0
+      ]
+    },
+    {
+      "seed": 1202,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.6188600393670707
+          },
+          "other": {
+            "recall": 1.0,
+            "retained": 1.0
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7288758079150603
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7288758079150603
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7288758079150603
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7447916666666666,
+          "best": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6510416666666666,
+          "best": [
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        60,
+        55,
+        0
+      ]
+    },
+    {
+      "seed": 1203,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.27918417470903245
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.09841238720101556
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9777377624078648
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7166539056311649
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.801294552236322
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.801294552236322
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.734375,
+          "best": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6822916666666666,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        50,
+        66,
+        0
+      ]
+    },
+    {
+      "seed": 1204,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              4
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.4254274512411587
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.39388391275030954
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9720823773785184
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.6059950890331833
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.587870487136748
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.587870487136748
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7526041666666666,
+          "best": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.7526041666666666,
+          "best": [
+            [
+              3,
+              10
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        57,
+        59,
+        0
+      ]
+    },
+    {
+      "seed": 1205,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              5,
+              9
+            ],
+            [
+              0,
+              7
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.47049502469555393
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.3429289343584514
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.8779330349219414
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5817922128395882
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5052458682162663
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5052458682162663
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7317708333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.71875,
+          "best": [
+            [
+              8,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        58,
+        57,
+        0
+      ]
+    },
+    {
+      "seed": 1206,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              4,
+              9
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.31399108589933983
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.08908932735303829
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.8447006057609004
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.47526072319773155
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "calls": 30,
+          "rows": 7416,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.8557136512413624
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4260545119599149
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5872613482039658
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.765625,
+          "best": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6770833333333334,
+          "best": [
+            [
+              0,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        52,
+        59,
+        0
+      ]
+    },
+    {
+      "seed": 1207,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.46154585735572456
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.1967795365201221
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5232457808934603
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5232457808934603
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5232457808934603
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7421875,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6744791666666666,
+          "best": [
+            [
+              3,
+              10
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        54,
+        49,
+        0
+      ]
+    },
+    {
+      "seed": 1208,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.15901727646590325
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.1840840166295238
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.5332070377127955
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.5332070377127955
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.5332070377127955
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.71875,
+          "best": [
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.7057291666666666,
+          "best": [
+            [
+              8,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        53,
+        47,
+        0
+      ]
+    },
+    {
+      "seed": 1209,
+      "train": 370,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.14867657760649616
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.07454426886941827
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8887530453218832
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8887530453218832
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              9,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8887530453218832
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7161458333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6640625,
+          "best": [
+            [
+              3,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        56,
+        57,
+        0
+      ]
+    }
+  ],
+  "white_logistic": [
+    {
+      "seed": 1200,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              6,
+              10
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.13942717169559016
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.033032078336771145
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 1.0,
+            "retained": 1.0
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 1.0,
+            "retained": 1.0
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 1.0,
+            "retained": 1.0
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7265625,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6171875,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1201,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.0197463048820066
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.01670214693638439
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4453141275845575
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4453141275845575
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4453141275845575
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7421875,
+          "best": [
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.59375,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 1202,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.6975314203437214
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.5055573845980833
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 1.0,
+            "retained": 1.0
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 1.0,
+            "retained": 1.0
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 1.0,
+            "retained": 1.0
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7578125,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6458333333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 1203,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              1,
+              6
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.16384117086823444
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.0988577799402541
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9007409883799784
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.8992267354770079
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.3661868721390633
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.3661868721390633
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7473958333333334,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6458333333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "seed": 1204,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              0,
+              10
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.04669329902695523
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.02503221299441078
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9722467381216764
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.9734736026786033
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9879112877574588
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.43244506457174087
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9879112877574588
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.43244506457174087
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7447916666666666,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6588541666666666,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1205,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.04062548275604165
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.13753015806030586
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.5003007445527119
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.5003007445527119
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.5003007445527119
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.765625,
+          "best": [
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.5807291666666666,
+          "best": [
+            [
+              1,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        5,
+        5,
+        0
+      ]
+    },
+    {
+      "seed": 1206,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.14872077954014856
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.07551381312769608
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9837555590108081
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.41608507000276723
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9837555590108081
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.41608507000276723
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9837555590108081
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.41608507000276723
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7734375,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6744791666666666,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        5,
+        5,
+        0
+      ]
+    },
+    {
+      "seed": 1207,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              1,
+              6
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.010332727247814014
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.010218949873573739
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9781203140245683
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.37942082884048023
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9781203140245683
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.37942082884048023
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9781203140245683
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.37942082884048023
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7421875,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.625,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        3,
+        5,
+        0
+      ]
+    },
+    {
+      "seed": 1208,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.10631439297962882
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.04648185317413764
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.46821888911615284
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.46821888911615284
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.46821888911615284
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7213541666666666,
+          "best": [
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.5703125,
+          "best": [
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1209,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              7
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.09665723318971958
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.12127847887750642
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.42541682390808333
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.42541682390808333
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.42541682390808333
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7291666666666666,
+          "best": [
+            [
+              7,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6848958333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "white_forest": [
+    {
+      "seed": 1200,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              6,
+              10
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.3923713554179361
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.38732956768822047
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4735426661578425
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4735426661578425
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4735426661578425
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.734375,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.609375,
+          "best": [
+            [
+              5,
+              10
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1201,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.15565879141732233
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.06396241737053703
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9805402629819131
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.634349967342232
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9805402629819131
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.634349967342232
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9805402629819131
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.634349967342232
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.75,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6458333333333334,
+          "best": [
+            [
+              2,
+              10
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 1202,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.5692175775944542
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.6234392119514863
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7701169102860753
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7701169102860753
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.7701169102860753
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7682291666666666,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6328125,
+          "best": [
+            [
+              5,
+              10
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 1203,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              1,
+              6
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.562316548924829
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6003406285166172
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9302807296450947
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.40744862645774615
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4954786847270076
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.996267360107672
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.5681601843219827
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7708333333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6119791666666666,
+          "best": [
+            [
+              5,
+              10
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "seed": 1204,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              0,
+              10
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.2899978525406715
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.3049945948138022
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.3930358459248546
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9727243612685129
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.40699086364193215
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9727243612685129
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.40699086364193215
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7734375,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.640625,
+          "best": [
+            [
+              5,
+              10
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1205,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.11000947574823618
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.16496809662691267
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6396909052218103
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 27,
+          "rows": 6762,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6396909052218103
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.6396909052218103
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7604166666666666,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6041666666666666,
+          "best": [
+            [
+              5,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        5,
+        5,
+        0
+      ]
+    },
+    {
+      "seed": 1206,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.1529446203639928
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.1282145816056767
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9365157703998991
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.4432163931664746
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.31857964974393005
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.31857964974393005
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7890625,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6901041666666666,
+          "best": [
+            [
+              2,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        5,
+        5,
+        0
+      ]
+    },
+    {
+      "seed": 1207,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              1,
+              6
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.2988970554639806
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.3416222388324217
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.593651174233541
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.593651174233541
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.593651174233541
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7630208333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.5416666666666666,
+          "best": [
+            [
+              5,
+              10
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        3,
+        5,
+        0
+      ]
+    },
+    {
+      "seed": 1208,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.2619551098405111
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.04618669346961237
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.7978359538425093
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.7978359538425093
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 1.0,
+            "retained": 1.0
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.7978359538425093
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7447916666666666,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.5703125,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1209,
+      "train": 2419,
+      "methods": {
+        "random": {
+          "chosen": [
+            [
+              2,
+              7
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "calls": 0,
+          "rows": 0,
+          "same": {
+            "recall": 0.0,
+            "retained": 0.19933513822657437
+          },
+          "other": {
+            "recall": 0.0,
+            "retained": 0.13072164913749995
+          }
+        },
+        "uniform": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "calls": 30,
+          "rows": 7638,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.916756073559601
+          },
+          "other": {
+            "recall": 1.0,
+            "retained": 1.0
+          }
+        },
+        "staged": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 28,
+          "rows": 7089,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9936922643596132
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.4217767186904262
+          }
+        },
+        "full": {
+          "chosen": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "calls": 101,
+          "rows": 25728,
+          "same": {
+            "recall": 0.5,
+            "retained": 0.9936922643596132
+          },
+          "other": {
+            "recall": 0.5,
+            "retained": 0.4217767186904262
+          }
+        }
+      },
+      "reference": {
+        "same": {
+          "accuracy": 0.7395833333333334,
+          "best": [
+            [
+              1,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        },
+        "other": {
+          "accuracy": 0.6119791666666666,
+          "best": [
+            [
+              5,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "calls": 200,
+          "rows": 76800
+        }
+      },
+      "violations": [
+        0,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "seconds": 32.90962569999829
+}

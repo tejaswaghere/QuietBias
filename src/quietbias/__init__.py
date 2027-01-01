@@ -8,6 +8,7 @@ from quietbias.groups import GroupReport, compare_groups
 from quietbias.overlap import OverlapReport, audit_overlap
 from quietbias.ranking import PairScore, Ranking, rank_pairs
 from quietbias.slices import Example, SliceReport, discover_errors
+from quietbias.sources import SourceReport, SourceRow, audit_sources
 from quietbias.text import (
     Case,
     TextFinding,
@@ -32,6 +33,8 @@ __all__ = [
     "Ranking",
     "Screening",
     "SliceReport",
+    "SourceReport",
+    "SourceRow",
     "TextFinding",
     "TextPlan",
     "TextReport",
@@ -40,6 +43,7 @@ __all__ = [
     "audit",
     "audit_model",
     "audit_overlap",
+    "audit_sources",
     "audit_totals",
     "compare_by_class",
     "compare_decisions",

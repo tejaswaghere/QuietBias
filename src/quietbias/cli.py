@@ -22,6 +22,7 @@ from quietbias.exchange import (
 from quietbias.groups import compare_groups
 from quietbias.overlap import audit_overlap
 from quietbias.slices import discover_errors
+from quietbias.sources import audit_sources, read_sources
 from quietbias.totals import audit_totals, read_totals
 
 
@@ -213,7 +214,21 @@ def main(argv: list[str] | None = None) -> int:
     totals.add_argument("--target", required=True)
     totals.add_argument("--minimum", type=int, default=30)
     totals.add_argument("--fail-on-match", action="store_true")
+    sources = sub.add_parser(
+        "sources", help="Check binary label association with dataset source"
+    )
+    sources.add_argument("train", type=Path)
+    sources.add_argument("evaluation", type=Path)
     args = parser.parse_args(argv)
+    if args.command == "sources":
+        try:
+            report_sources = audit_sources(
+                read_sources(args.train), read_sources(args.evaluation)
+            )
+            print(json.dumps(asdict(report_sources), indent=2, allow_nan=False))
+            return 0
+        except (csv.Error, ValueError, TypeError, OSError) as exc:
+            parser.error(str(exc))
     if args.command == "totals":
         try:
             result = audit_totals(

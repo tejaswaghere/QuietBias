@@ -45,6 +45,10 @@ In the [hourly rental study](docs/results/bike.md), two columns summed to the ta
 uv run --locked quietbias totals examples/counts-dev.csv examples/counts-check.csv --target orders --minimum 4
 ```
 
+## Could the dataset source explain a high score?
+
+Run `uv run --locked quietbias sources examples/sources-train.csv examples/sources-test.csv` to compare a source-only baseline with model ranking within each collection. The [example](docs/sources.md) scores 0.833 AUC overall and 0.500 within collections.
+
 ## Check for overlap before evaluation
 
 Run `uv run --locked quietbias overlap examples/reference.jsonl examples/evaluation.jsonl` to find repeated messages and templates without model access. See the [overlap guide](docs/overlap.md) and the [Indian SMS transfer study](docs/results/india.md). One model that worked well on UCI messages missed 621 of 627 spam messages on this sample.

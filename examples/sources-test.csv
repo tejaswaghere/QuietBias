@@ -1,0 +1,6 @@
+id,group,source,label,score
+5,e,north,1,0.9
+6,f,north,1,0.9
+7,g,north,0,0.9
+8,h,south,0,0.1
+9,i,south,0,0.1

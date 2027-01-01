@@ -1,5 +1,7 @@
 # QuietBias status | 2027-01-01
 
+[Repeated observations](docs/sources.md#do-repeated-observations-dominate-the-result) now report class error concentration, group deletion ranges and ROC AUC within source and group. Direct enumeration agreed across five seeds. All 242 tests passed locally and the initial synthetic benchmark reproduced excluding timings.
+
 [Source diagnostics](docs/sources.md) compare training prevalence by source with pooled and within-source ranking on disjoint groups. The synthetic example shows how collection differences inflate apparent ranking. All 230 tests passed locally and the initial synthetic benchmark reproduced excluding timings.
 
 [Wine transfer](docs/results/wine.md) checked numeric pair rankings on separate samples. After holding both sulfur columns fixed, staged recall was 88.75% on the same type and 32.50% on the opposite type. The validation callback blocks invalid batches. Both runs are exploratory.

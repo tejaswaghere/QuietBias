@@ -47,7 +47,7 @@ uv run --locked quietbias totals examples/counts-dev.csv examples/counts-check.c
 
 ## Could the dataset source explain a high score?
 
-Run `uv run --locked quietbias sources examples/sources-train.csv examples/sources-test.csv` to compare a source-only baseline with model ranking within each collection. The [example](docs/sources.md) scores 0.833 AUC overall and 0.500 within collections.
+Run `uv run --locked quietbias sources examples/sources-train.csv examples/sources-test.csv` to compare a source-only baseline with model ranking within each collection. The [example](docs/sources.md) scores 0.833 AUC overall and 0.500 within collections. Add `--threshold 0.5` for a model that predicts positive at 0.5 or above to check whether misses or false alarms concentrate in one group.
 
 ## Check for overlap before evaluation
 

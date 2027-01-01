@@ -219,11 +219,18 @@ def main(argv: list[str] | None = None) -> int:
     )
     sources.add_argument("train", type=Path)
     sources.add_argument("evaluation", type=Path)
+    sources.add_argument(
+        "--threshold",
+        type=float,
+        help="count model scores at or above this cutoff as positive",
+    )
     args = parser.parse_args(argv)
     if args.command == "sources":
         try:
             report_sources = audit_sources(
-                read_sources(args.train), read_sources(args.evaluation)
+                read_sources(args.train),
+                read_sources(args.evaluation),
+                threshold=args.threshold,
             )
             print(json.dumps(asdict(report_sources), indent=2, allow_nan=False))
             return 0

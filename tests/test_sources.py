@@ -1,4 +1,5 @@
 import json
+import random
 from pathlib import Path
 
 import pytest
@@ -89,3 +90,105 @@ def test_csv_errors(tmp_path, text):
     with pytest.raises(SystemExit) as err:
         main(["sources", str(path), "examples/sources-test.csv"])
     assert err.value.code == 2
+
+
+def test_concentrated_misses_and_boundary():
+    rows = [
+        SourceRow("10", "u", "s", 1, 0.1),
+        SourceRow("11", "u", "s", 1, 0.1),
+        SourceRow("12", "u", "s", 0, 0.1),
+        SourceRow("13", "v", "s", 1, 0.5),
+        SourceRow("14", "v", "s", 0, 0.5),
+        SourceRow("15", "v", "s", 0, 0.6),
+    ]
+    out = audit_sources(TRAIN, rows, threshold=0.5)
+    assert out.matched_pairs == 4 and out.mixed_source_groups == 2
+    assert out.matched_model_auc == pytest.approx(1.5 / 4)
+    assert out.misses.errors == 2 and out.misses.groups_with_errors == 1
+    assert out.misses.most_errors_in_one_group == 2
+    assert out.misses.row_rate == pytest.approx(2 / 3)
+    assert out.misses.mean_group_rate == 0.5
+    assert (out.misses.omit_one_min, out.misses.omit_one_max) == (0, 1)
+    assert out.false_alarms.errors == 2
+    assert audit_sources(TRAIN, reversed(rows), threshold=0.5) == out
+
+
+def test_one_group_per_class_across_sources():
+    rows = [SourceRow("10", "z", "s", 1, 0.6), SourceRow("11", "z", "t", 0, 0.2)]
+    out = audit_sources(TRAIN, rows, threshold=0.5)
+    assert out.matched_pairs == 0 and out.matched_model_auc is None
+    assert out.misses.omit_one_min is None and out.false_alarms.omit_one_max is None
+    assert out.misses.groups_with_errors == 0
+    assert out.misses.most_errors_in_one_group == 0
+
+
+def test_no_scores_still_counts_matched_pairs():
+    rows = [SourceRow("10", "g", "x", 1), SourceRow("11", "g", "x", 0)]
+    out = audit_sources(TRAIN, rows)
+    assert out.matched_pairs == 1 and out.matched_model_auc is None
+    assert out.misses is None and out.false_alarms is None
+    with pytest.raises(ValueError):
+        audit_sources(TRAIN, rows, threshold=0.5)
+
+
+@pytest.mark.parametrize("threshold", [float("inf"), float("nan"), True])
+def test_invalid_threshold(threshold):
+    with pytest.raises(ValueError):
+        audit_sources(TRAIN, TEST, threshold=threshold)
+
+
+def test_threshold_cli(capsys):
+    assert (
+        main(
+            [
+                "sources",
+                "examples/sources-train.csv",
+                "examples/sources-test.csv",
+                "--threshold",
+                "0.9",
+            ]
+        )
+        == 0
+    )
+    data = json.loads(capsys.readouterr().out)
+    assert data["false_alarms"]["errors"] == 1
+    assert data["misses"]["errors"] == 0
+    assert data["matched_model_auc"] is None
+
+
+@pytest.mark.parametrize("seed", range(5))
+def test_against_explicit_pairs_and_group_deletions(seed):
+    rng = random.Random(seed)
+    rows = [
+        SourceRow(
+            str(i + 10),
+            str(rng.randrange(6)),
+            str(rng.randrange(3)),
+            i % 2,
+            rng.randrange(4),
+        )
+        for i in range(50)
+    ]
+    out = audit_sources(TRAIN, rows, threshold=2)
+    pairs = [
+        (p, n)
+        for p in rows
+        for n in rows
+        if p.label and not n.label and p.source == n.source
+    ]
+    matched = [(p, n) for p, n in pairs if p.group == n.group]
+    for subset, count, auc in (
+        (pairs, out.within_pairs, out.within_model_auc),
+        (matched, out.matched_pairs, out.matched_model_auc),
+    ):
+        assert count == len(subset)
+        assert auc == sum(
+            (p.score > n.score) + 0.5 * (p.score == n.score) for p, n in subset
+        ) / len(subset)
+    for label, stats in enumerate((out.false_alarms, out.misses)):
+        selected = [r for r in rows if r.label == label]
+        rates = []
+        for group in {r.group for r in selected}:
+            left = [r for r in selected if r.group != group]
+            rates.append(sum((r.score >= 2) != label for r in left) / len(left))
+        assert (stats.omit_one_min, stats.omit_one_max) == (min(rates), max(rates))
